@@ -1,0 +1,1615 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS — الطبعة الأولى 2026، تأليف يوسف بن جمعه بن شويرد العبري. مرجع تعليمي عملي للمنشآت الغذائية في سلطنة عُمان.">
+<link rel="icon" type="image/png" href="assets/726f144c9d84.png">
+<title>الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS | يوسف بن جمعه بن شويرد العبري</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@600;700;800&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3f8f5; --surface:#ffffff; --surface2:#e9f3ee; --ink:#10231e; --muted:#4d665e;
+  --green:#064e3b; --green2:#0b7a6e; --teal:#0e9484; --gold:#b8860b; --gold2:#c9a227;
+  --line:#d7e6df; --soft:#e6f2ec; --danger:#b3261e; --warnbg:#fdf6e0; --warnline:#e5cf8a;
+  --hero-bg:#053f31; --hero-ink:#f2faf6; --hero-muted:#bfe0d4;
+  --shadow:0 10px 30px rgba(6,78,59,.10); --radius:18px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0a1714; --surface:#12241f; --surface2:#16302a; --ink:#e9f3ef; --muted:#a9c2b8;
+    --green:#7fd1c0; --green2:#2dd4bf; --teal:#2dd4bf; --gold:#e3c565; --gold2:#c9a227;
+    --line:#24443a; --soft:#16302a; --danger:#f2b8b5; --warnbg:#2c2712; --warnline:#6b5d24;
+    --hero-bg:#042e23; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.85;font-size:17px;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,h4{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;line-height:1.5;margin:0}
+p{margin:0}
+a{color:var(--green2)}
+button,input,select{font:inherit}
+button,[role="button"],input,select{min-height:44px}
+.num{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{scroll-margin-top:92px}
+
+/* Header */
+header.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.brand .mark{width:54px;height:54px;display:grid;place-items:center;flex-shrink:0}.brand .mark img{width:100%;height:100%;object-fit:contain;display:block}
+.brand b{font-family:"Noto Kufi Arabic",sans-serif;font-size:1rem;display:block;line-height:1.4}
+.brand small{color:var(--muted);font-size:.78rem;display:block;line-height:1.4}
+nav.main{display:flex;gap:2px;margin-inline-start:auto;flex-wrap:wrap;justify-content:flex-end}
+nav.main a{color:var(--ink);text-decoration:none;padding:10px 11px;border-radius:10px;font-size:.95rem;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+nav.main a:hover{background:var(--soft)}
+.langbtn{border:1.5px solid var(--green2);background:transparent;color:var(--green2);border-radius:999px;padding:6px 16px;font-weight:700;cursor:pointer;flex-shrink:0}
+.langbtn:hover{background:var(--soft)}
+@media(max-width:900px){
+  nav.main{display:none}.brand small{display:none}
+  .brand{min-width:0;flex-shrink:1}
+  .brand b{font-size:.92rem}
+  .brand .mark{width:46px;height:46px}
+  .brand b{font-size:.84rem!important}
+  .langbtn{padding:6px 13px}
+  .topbar{gap:10px}
+}
+.mobilenav{display:none}
+@media(max-width:900px){
+  .mobilenav{display:flex;gap:6px;flex-wrap:wrap;padding:0 0 10px}
+  .mobilenav a{text-decoration:none;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-size:.88rem;font-weight:600;min-height:40px;display:inline-flex;align-items:center}
+}
+html,body{overflow-x:clip}
+img{max-width:100%}
+
+/* Hero */
+.hero{background:radial-gradient(900px 480px at 85% -10%,rgba(20,184,166,.35),transparent 60%),radial-gradient(700px 420px at 5% 110%,rgba(201,162,39,.22),transparent 60%),var(--hero-bg);color:var(--hero-ink)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:38px;align-items:center;padding-top:52px;padding-bottom:46px}
+@media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr);padding-top:36px;padding-bottom:34px}}
+.edition{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(201,162,39,.65);color:#ecd27a;border-radius:999px;padding:5px 16px;font-weight:700;font-size:.92rem}
+.hero h1{font-size:clamp(1.75rem,4.6vw,3.1rem);font-weight:800;margin:18px 0 10px;overflow-wrap:break-word}
+.hero-grid>div{min-width:0}
+.hero h1 .ofsms{color:#5eead4;letter-spacing:.5px}
+.hero .sub{color:var(--hero-muted);font-size:1.12rem;max-width:34em}
+.author-line{margin-top:20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.author-line .who{font-family:"Noto Kufi Arabic",sans-serif;font-weight:700;font-size:1.08rem}
+.author-line .role{color:#ecd27a;font-size:.92rem;font-weight:600}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:11px 26px;font-weight:700;text-decoration:none;cursor:pointer;border:1.5px solid transparent;min-height:48px;font-size:1rem;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:linear-gradient(135deg,#d9b23c,#b8860b);color:#231a02}
+.btn-gold:hover{background:linear-gradient(135deg,#e6c34d,#c79a12)}
+.btn-ghost{background:transparent;border-color:rgba(191,224,212,.6);color:var(--hero-ink)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn-green{background:var(--green2);color:#fff}
+.btn-green:hover{background:var(--teal)}
+.btn-outline{background:transparent;border-color:var(--green2);color:var(--green2)}
+.btn-outline:hover{background:var(--soft)}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:34px}
+@media(max-width:640px){.hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hstat{background:rgba(255,255,255,.07);border:1px solid rgba(191,224,212,.25);border-radius:14px;padding:12px 14px;text-align:center}
+.hstat b{display:block;font-family:"Noto Kufi Arabic",sans-serif;font-size:1.35rem;color:#fff;line-height:1.4}
+.hstat span{color:var(--hero-muted);font-size:.85rem}
+.hero-fig{position:relative;min-width:0}
+.hero-fig img{width:100%;height:auto;display:block;border-radius:22px;border:3px solid rgba(201,162,39,.55);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.temp-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;justify-content:center}
+.tchip{background:rgba(255,255,255,.1);border:1px solid rgba(191,224,212,.35);border-radius:999px;padding:6px 14px;font-size:.9rem;font-weight:600}
+.tchip b{color:#5eead4}
+
+/* Sections */
+.sec{padding:56px 0 8px}
+.sec-head{max-width:46em;margin-bottom:26px}
+.sec-head .kicker{color:var(--gold);font-weight:700;font-size:.95rem}
+.sec-head h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;color:var(--green);margin:4px 0 8px}
+.sec-head p{color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.note{background:var(--warnbg);border:1px solid var(--warnline);border-radius:14px;padding:14px 18px;font-size:.98rem}
+.note b{color:var(--gold)}
+
+/* About tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:0}
+.tabbtn{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 20px;font-weight:700;cursor:pointer;min-height:46px}
+.tabbtn[aria-selected="true"]{background:var(--green2);border-color:var(--green2);color:#fff}
+.tabpanel{padding:28px;margin-top:16px}
+.tabpanel[hidden]{display:none}
+.tabpanel h3{color:var(--green);font-size:1.25rem;margin-bottom:12px}
+.tabpanel p+p{margin-top:12px}
+.dedication{font-family:"Amiri",serif;font-size:1.35rem;line-height:2.1;text-align:center;color:var(--green);padding:10px 6px}
+.sig{margin-top:18px;text-align:end;font-family:"Amiri",serif;font-size:1.2rem;color:var(--gold)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:18px}
+.fact{background:var(--soft);border-radius:14px;padding:16px 18px}
+.fact b{display:block;color:var(--green);font-family:"Noto Kufi Arabic",sans-serif;margin-bottom:4px}
+.fact span{color:var(--muted);font-size:.96rem}
+
+/* Journey */
+.journey{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:step}
+@media(max-width:900px){.journey{grid-template-columns:minmax(0,1fr)}}
+.step{padding:22px 18px;position:relative}
+.step .n{width:46px;height:46px;border-radius:50%;background:var(--hero-bg);color:#5eead4;font-family:"Noto Kufi Arabic",sans-serif;font-weight:800;font-size:1.2rem;display:grid;place-items:center;margin-bottom:12px;border:2px solid var(--gold2)}
+.step h3{font-size:1.05rem;color:var(--green);margin-bottom:6px}
+.step p{color:var(--muted);font-size:.96rem}
+.step a{font-weight:700;text-decoration:none}
+
+/* Pillars */
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pillars{grid-template-columns:minmax(0,1fr)}}
+.pillar{padding:24px;text-decoration:none;color:var(--ink);display:block;transition:transform .15s ease,border-color .15s ease}
+.pillar:hover{transform:translateY(-3px);border-color:var(--green2)}
+.pillar .ic{width:56px;height:56px;border-radius:16px;background:var(--soft);display:grid;place-items:center;margin-bottom:14px}
+.pillar .no{color:var(--gold);font-weight:700;font-size:.88rem}
+.pillar h3{font-size:1.12rem;color:var(--green);margin:2px 0 8px}
+.pillar p{color:var(--muted);font-size:.97rem}
+.pillar .go{margin-top:14px;color:var(--green2);font-weight:700;font-size:.95rem}
+
+/* Quick temps */
+.qtemps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.qtemps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.qtemp{padding:20px;text-align:center}
+.qtemp .big{font-family:"Noto Kufi Arabic",sans-serif;font-size:1.9rem;font-weight:800;color:var(--green2);line-height:1.4}
+.qtemp.danger .big{color:var(--danger)}
+.qtemp b{display:block;margin-top:2px}
+.qtemp span{color:var(--muted);font-size:.92rem}
+
+/* Encyclopedia */
+.searchbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.searchbar .field{flex:1 1 260px;position:relative}
+.searchbar input[type="search"]{width:100%;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);padding:11px 20px;font-size:1rem;min-height:50px}
+.searchbar input[type="search"]:focus{outline:2px solid var(--green2);outline-offset:1px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 6px}
+.chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:600;cursor:pointer;min-height:44px;font-size:.95rem}
+.chip[aria-pressed="true"]{background:var(--green2);border-color:var(--green2);color:#fff}
+.progress-line{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:14px 0 4px;color:var(--muted);font-size:.95rem}
+.progress-track{flex:1 1 180px;height:12px;background:var(--surface2);border-radius:999px;overflow:hidden;border:1px solid var(--line)}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--green2),var(--teal));border-radius:999px;transition:width .4s ease}
+.pillar-group{margin-top:34px;scroll-margin-top:100px}
+.pillar-group>h3{font-size:1.3rem;color:var(--green);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pillar-group>h3 .badge{background:var(--hero-bg);color:#5eead4;border-radius:10px;padding:3px 14px;font-size:.9rem;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:700}
+.pillar-group>.gdesc{color:var(--muted);margin:6px 0 16px;max-width:52em}
+details.chapter{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:14px;overflow:hidden;scroll-margin-top:100px}
+details.chapter[open]{border-color:var(--green2)}
+details.chapter summary{cursor:pointer;list-style:none;padding:18px 22px;display:flex;align-items:center;gap:14px;min-height:56px}
+details.chapter summary::-webkit-details-marker{display:none}
+details.chapter summary .cno{background:var(--soft);color:var(--green);font-weight:800;font-family:"Noto Kufi Arabic",sans-serif;border-radius:10px;padding:4px 12px;flex-shrink:0;font-size:.95rem}
+details.chapter summary .ctitle{font-family:"Noto Kufi Arabic",sans-serif;font-weight:700;font-size:1.08rem;color:var(--ink)}
+details.chapter summary .csub{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:400;color:var(--muted);font-size:.93rem}
+details.chapter summary .chev{margin-inline-start:auto;flex-shrink:0;color:var(--green2);transition:transform .2s ease;font-size:1.2rem}
+details.chapter[open] summary .chev{transform:rotate(180deg)}
+details.chapter.done summary .cno{background:var(--green2);color:#fff}
+.chapter-body{padding:2px 22px 22px;border-top:1px dashed var(--line)}
+.chapter-body h4{color:var(--green);font-size:1.02rem;margin:18px 0 8px}
+.chapter-body p{margin:8px 0}
+.chapter-body ul,.chapter-body ol{margin:8px 0;padding-inline-start:24px}
+.chapter-body li{margin:5px 0}
+.chapter-body li::marker{color:var(--green2);font-weight:700}
+.tip{background:var(--soft);border-inline-start:4px solid var(--green2);border-radius:10px;padding:12px 16px;margin:16px 0}
+.tip b{color:var(--green)}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.97rem}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:start;vertical-align:top;overflow-wrap:anywhere}
+th{background:var(--soft);color:var(--green);font-family:"Noto Kufi Arabic",sans-serif;font-size:.95rem}
+ul.check{list-style:none;padding-inline-start:4px}
+ul.check li{padding-inline-start:34px;position:relative;margin:8px 0}
+ul.check li::before{content:"";position:absolute;inset-inline-start:0;top:5px;width:20px;height:20px;border:2px solid var(--green2);border-radius:6px;background:var(--surface)}
+.chapter-foot{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.smallbtn{border:1.5px solid var(--green2);background:transparent;color:var(--green2);border-radius:999px;padding:8px 18px;font-weight:700;cursor:pointer;min-height:44px;font-size:.95rem}
+.smallbtn:hover{background:var(--soft)}
+.smallbtn.done{background:var(--green2);color:#fff}
+.empty-msg{padding:28px;text-align:center;color:var(--muted)}
+[hidden]{display:none!important}
+
+/* Ask */
+.askbox{padding:26px}
+.askrow{display:flex;gap:10px;flex-wrap:wrap}
+.askrow input{flex:1 1 260px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);padding:11px 20px;min-height:50px}
+.askrow input:focus{outline:2px solid var(--green2)}
+.ask-samples{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.ask-answer{margin-top:18px;background:var(--soft);border-radius:14px;padding:18px 20px}
+.ask-answer b{color:var(--green)}
+
+/* Forms / exam / certificate */
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:900px){.two-col{grid-template-columns:minmax(0,1fr)}}
+.panel{padding:28px}
+.panel h3{color:var(--green);font-size:1.2rem;margin-bottom:10px}
+.panel p{color:var(--muted)}
+form.trainee{margin-top:18px;display:grid;gap:14px}
+form.trainee label{font-weight:700;display:block;margin-bottom:6px}
+form.trainee input{width:100%;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);padding:11px 16px;min-height:50px}
+form.trainee input:focus{outline:2px solid var(--green2)}
+.phone-row{display:flex;gap:8px}
+.phone-row .prefix{display:grid;place-items:center;border:1.5px solid var(--line);border-radius:12px;background:var(--soft);padding:0 16px;font-weight:700;direction:ltr}
+.form-msg{border-radius:12px;padding:13px 16px;font-weight:600}
+.form-msg.ok{background:var(--soft);color:var(--green)}
+.form-msg.err{background:#fdecea;color:var(--danger)}
+@media(prefers-color-scheme:dark){.form-msg.err{background:#3a1714}}
+.rules{list-style:none;padding:0;margin:16px 0;display:grid;gap:10px}
+.rules li{display:flex;gap:12px;align-items:flex-start}
+.rules .ric{width:38px;height:38px;flex-shrink:0;border-radius:11px;background:var(--soft);display:grid;place-items:center;color:var(--green2);font-weight:800;font-family:"Noto Kufi Arabic",sans-serif}
+.rules b{color:var(--ink)}
+.rules span{color:var(--muted);display:block;font-size:.96rem}
+.cert{margin-top:6px;background:linear-gradient(160deg,#fffdf4,#f7efdb);color:#243b33;border:2px solid var(--gold2);border-radius:8px;padding:30px 26px;text-align:center;position:relative;box-shadow:var(--shadow)}
+.cert::before{content:"";position:absolute;inset:9px;border:1.5px solid rgba(184,134,11,.55);border-radius:5px;pointer-events:none;z-index:1}
+.cert .ct{font-family:"Noto Kufi Arabic",sans-serif;font-weight:800;color:#064e3b;font-size:1.35rem}
+.cert .cs{color:#8a6d1a;font-weight:700;font-size:.92rem;margin-top:2px}
+.cert .cname{font-family:"Amiri","IBM Plex Sans Arabic","Noto Kufi Arabic",serif;font-size:1.9rem;color:#064e3b;margin:16px 0 4px;min-height:1.4em}
+.cert p{color:#4d665e;font-size:.97rem}
+.cert-meta{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:22px;text-align:start;flex-wrap:wrap}
+.cert-meta .serial{font-size:.9rem;color:#4d665e}
+.cert-meta .serial b{color:#064e3b;direction:ltr;unicode-bidi:isolate}
+.cert-meta .sign{font-family:"Amiri",serif;font-size:1.15rem;color:#064e3b;text-align:center}
+.cert-meta .sign small{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:.8rem;color:#8a6d1a;font-weight:700}
+/* OFSMS official logo */
+.hero-logo{margin-bottom:22px;background:#fffdf7;border:2px solid rgba(201,162,39,.75);border-radius:20px;padding:16px 20px;box-shadow:0 18px 40px rgba(0,0,0,.28);max-width:560px}
+.hero-logo img{width:100%;height:auto;display:block}
+@media(max-width:560px){.hero-logo{padding:12px 14px;border-radius:16px}}
+.cert{overflow:hidden;isolation:isolate}
+.cert>*{position:relative;z-index:1}
+.cert-logo{display:flex;justify-content:center;margin-bottom:14px}
+.cert-logo img{width:min(400px,88%);height:auto;display:block}
+.cert-meta{align-items:center}
+.cert-meta .sign{max-width:340px;position:relative;padding-top:104px}
+.cert-seal{position:absolute;top:-30px;left:50%;z-index:2;width:168px;height:168px;margin:0;transform:translateX(-88%) rotate(-8deg);opacity:.94;pointer-events:none}
+.cert-seal img{width:100%;height:100%;object-fit:contain;display:block}
+.sign-name{position:relative;z-index:1;font-family:"Amiri","IBM Plex Sans Arabic","Noto Kufi Arabic",serif;font-size:1.42rem;font-weight:700;line-height:1.65;color:#1a294b;transform:rotate(-2deg);text-shadow:0 1px 0 rgba(26,158,75,.3)}
+.sign-line{height:1.5px;background:linear-gradient(90deg,transparent,#1a9e4b,transparent);margin:5px 4px 6px}
+@media(max-width:640px){.cert-meta{justify-content:center;text-align:center}.cert-meta .serial{width:100%}}
+
+/* Oman + footer */
+.oman{padding:30px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:26px;align-items:center}
+@media(max-width:900px){.oman{grid-template-columns:minmax(0,1fr)}}
+.oman h3{color:var(--green);font-size:1.3rem;margin-bottom:10px}
+.oman p{color:var(--muted)}
+.oman p+p{margin-top:10px}
+.flag{display:flex;height:14px;border-radius:999px;overflow:hidden;border:1px solid var(--line);margin-bottom:16px}
+.flag i{flex:1}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.contact-list li{display:flex;gap:12px;align-items:center}
+.contact-list a{font-weight:700;text-decoration:none}
+footer{margin-top:64px;background:var(--hero-bg);color:var(--hero-muted);padding:40px 0 34px}
+footer .fgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:800px){footer .fgrid{grid-template-columns:minmax(0,1fr)}}
+footer h4{color:#fff;margin-bottom:12px;font-size:1.05rem}
+footer a{color:#bfe0d4;text-decoration:none;display:inline-flex;align-items:center;min-height:36px;padding:3px 0}
+footer a:hover{color:#5eead4}
+footer ul{list-style:none;padding:0;margin:0}
+footer .copy{border-top:1px solid rgba(191,224,212,.25);margin-top:30px;padding-top:18px;font-size:.92rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.en-note{margin-top:14px}
+@media print{
+  header.top,.cta-row,.searchbar,.chips,.chapter-foot,.askbox,.langbtn,.mobilenav{display:none!important}
+  body{background:#fff}
+  details.chapter{break-inside:avoid}
+  .hero{background:#fff;color:#000}
+}
+</style>
+<meta name="description" content="الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS: منصة تعليمية تفاعلية في إدارة وسلامة الغذاء، 24 فصلاً واختبار وشهادة إلكترونية."><link rel="canonical" href="https://yousufalabri.github.io/ofsms/"></head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="#home" aria-label="الموسوعة العُمانية لإدارة وسلامة الغذاء">
+        <span class="mark" aria-hidden="true"><img src="assets/726f144c9d84.png" alt="" width="500" height="557"></span>
+        <span><b data-en="Omani Encyclopedia of Food Management &amp; Safety">الموسوعة العُمانية لإدارة وسلامة الغذاء</b><small>OFSMS · <span data-en="First Edition 2026">الطبعة الأولى 2026</span></small></span>
+      </a>
+      <nav class="main" aria-label="التنقل الرئيسي">
+        <a href="#about" data-en="About">عن الموسوعة</a>
+        <a href="#journey" data-en="Trainee Journey">رحلة المتدرب</a>
+        <a href="#pillars" data-en="Curriculum Pillars">أركان المنهج</a>
+        <a href="#encyclopedia" data-en="Encyclopedia">الفهرس والمحتوى</a>
+        <a href="#ask" data-en="Ask OFSMS">اسأل OFSMS</a>
+        <a href="#exam" data-en="Final Exam">الاختبار</a>
+        <a href="#certificate" data-en="Certificate">الشهادة</a>
+        <a href="#contact" data-en="Contact">تواصل</a>
+      </nav>
+      <button class="langbtn" id="langToggle" type="button" aria-label="Switch language / تبديل اللغة">EN</button>
+    </div>
+    <nav class="mobilenav" aria-label="التنقل">
+      <a href="#about" data-en="About">عن الموسوعة</a>
+      <a href="#journey" data-en="Journey">رحلة المتدرب</a>
+      <a href="#pillars" data-en="Pillars">الأركان</a>
+      <a href="#encyclopedia" data-en="Content">المحتوى</a>
+      <a href="#ask" data-en="Ask">اسأل OFSMS</a>
+      <a href="#trainee" data-en="Register">بيانات المتدرب</a>
+      <a href="#exam" data-en="Exam">الاختبار</a>
+      <a href="#certificate" data-en="Certificate">الشهادة</a>
+      <a href="#contact" data-en="Contact">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-logo">
+        <img src="assets/8c087a51b254.png" alt="شعار الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS" width="1580" height="583">
+      </div>
+      <span class="edition">✦ <span data-en="First Edition · 2026">الطبعة الأولى · 2026</span></span>
+      <h1><span data-en="The Omani Encyclopedia of Food Management &amp; Safety">الموسوعة العُمانية لإدارة وسلامة الغذاء</span> <span class="ofsms">OFSMS</span></h1>
+      <p class="sub" data-en="A practical educational reference for food establishments in the Sultanate of Oman: legislation, risk management and HACCP, hygiene practices, microbiology, the cold chain, and inspection readiness — written for daily work, not just theory.">مرجع تعليمي عملي للمنشآت الغذائية في سلطنة عُمان: التشريعات، وإدارة المخاطر ونظام HACCP، والممارسات الصحية، والميكروبيولوجيا، وسلسلة التبريد، والجاهزية للتفتيش — مكتوب ليُطبَّق في العمل اليومي، لا ليُقرأ نظرياً فقط.</p>
+      <div class="author-line">
+        <span class="role" data-en="Author">تأليف</span>
+        <span class="who">يوسف بن جمعه بن شويرد العبري</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="#encyclopedia" data-en="Start Reading">ابدأ القراءة</a>
+        <a class="btn btn-ghost" href="#journey" data-en="Trainee Journey">رحلة المتدرب</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><b class="num">6</b><span data-en="Curriculum pillars">أركان منهج</span></div>
+        <div class="hstat"><b class="num">24</b><span data-en="Practical chapters">فصلاً عملياً</span></div>
+        <div class="hstat"><b class="num">50</b><span data-en="Final exam questions">سؤالاً في الاختبار</span></div>
+        <div class="hstat"><b class="num">90%</b><span data-en="Pass mark">نسبة النجاح</span></div>
+      </div>
+    </div>
+    <figure class="hero-fig" style="margin:0">
+      <img src="assets/af0241bdf3a0.webp" alt="رسم توضيحي لمفتش سلامة غذاء يفحص الخضروات والأسماك بميزان حرارة وقائمة تحقق داخل مطبخ تجاري، مع قوس عُماني وساحل في الخلفية" width="1792" height="1344">
+      <div class="temp-chips" aria-label="درجات حرارة أساسية">
+        <span class="tchip"><span data-en="Chilling">التبريد</span> <b class="num">≤ 5°C</b></span>
+        <span class="tchip"><span data-en="Freezing">التجميد</span> <b class="num">≤ −18°C</b></span>
+        <span class="tchip"><span data-en="Cooking core">قلب الطهي</span> <b class="num">75°C</b></span>
+        <span class="tchip"><span data-en="Danger zone">منطقة الخطر</span> <b class="num">5–63°C</b></span>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<main class="wrap">
+
+<!-- About -->
+<section class="sec" id="about">
+  <div class="sec-head">
+    <span class="kicker" data-en="Front matter">الصفحات الأولى</span>
+    <h2 data-en="About the Encyclopedia">عن الموسوعة</h2>
+    <p data-en="Dedication, the author's word, a short biography, and the introduction.">الإهداء، وكلمة المؤلف، ونبذة عنه، ومقدمة الموسوعة.</p>
+  </div>
+  <div class="tabs" role="tablist" aria-label="أقسام عن الموسوعة">
+    <button class="tabbtn" role="tab" aria-selected="true" data-tab="dedication" type="button" data-en="Dedication">الإهداء</button>
+    <button class="tabbtn" role="tab" aria-selected="false" data-tab="author-word" type="button" data-en="Author's Word">كلمة المؤلف</button>
+    <button class="tabbtn" role="tab" aria-selected="false" data-tab="bio" type="button" data-en="About the Author">نبذة عن المؤلف</button>
+    <button class="tabbtn" role="tab" aria-selected="false" data-tab="intro" type="button" data-en="Introduction">المقدمة</button>
+  </div>
+
+  <div class="card tabpanel" id="tab-dedication" role="tabpanel">
+    <h3 data-en="Dedication">الإهداء</h3>
+    <p class="dedication">إلى كل يدٍ تُعدّ الطعام بأمانة،<br>وإلى كل من جعل سلامة ضيوفه قبل سرعة خدمتهم،<br>وإلى أسرتي التي كانت سندي في كل خطوة…<br>أهدي هذا العمل، راجياً أن يكون نافعاً لوطني عُمان وأبنائه.</p>
+    <p class="sig">يوسف بن جمعه بن شويرد العبري</p>
+  </div>
+
+  <div class="card tabpanel" id="tab-author-word" role="tabpanel" hidden>
+    <h3 data-en="Author's Word">كلمة المؤلف</h3>
+    <p>منذ عام <span class="num">2006</span> وأنا أعمل في قطاع الضيافة والأغذية والمشروبات، بين المطابخ والمطاعم وقاعات الضيوف. وفي كل محطة من محطاتي المهنية تعلّمت أن جودة الخدمة تبدأ من مكان لا يراه الضيف: من نظافة اليد التي تُعدّ طبقه، ومن درجة حرارة الثلاجة التي حُفظ فيها طعامه، ومن سجلٍّ صغير كُتب بصدق في نهاية اليوم.</p>
+    <p>وُلدت هذه الموسوعة من ملاحظة متكررة: كثير من العاملين في المنشآت الغذائية يريدون أن يعملوا بصورة صحيحة، لكنهم يحتاجون مرجعاً عربياً واضحاً يجمع لهم التشريع والممارسة اليومية في مكان واحد، بلغة بسيطة وأمثلة من واقع العمل في سلطنة عُمان. فجمعت فيها خلاصة ما تعلّمته ودرسته ومارسته، ورتّبتها في ستة أركان تقود المتدرب من فهم القانون إلى الجاهزية للتفتيش.</p>
+    <p>أملي أن تكون هذه الطبعة الأولى بداية، وأن تتطور الموسوعة بملاحظاتكم وتجاربكم، حتى تبقى مرجعاً حياً يخدم سلامة الغذاء في بلادنا.</p>
+    <p class="sig">يوسف بن جمعه بن شويرد العبري</p>
+  </div>
+
+  <div class="card tabpanel" id="tab-bio" role="tabpanel" hidden>
+    <h3 data-en="About the Author">نبذة عن المؤلف</h3>
+    <p><b>يوسف بن جمعه بن شويرد العبري</b> — مختص في الضيافة وإدارة الأغذية والمشروبات في سلطنة عُمان، بخبرة مهنية منذ عام <span class="num">2006</span> في فنادق ومنتجعات داخل السلطنة، في تشغيل المطاعم وإدارة فرق الخدمة والمطابخ.</p>
+    <div class="facts">
+      <div class="fact"><b data-en="Experience">الخبرة</b><span data-en="Hospitality and food &amp; beverage professional since 2006.">مهني في الضيافة والأغذية والمشروبات منذ عام 2006.</span></div>
+      <div class="fact"><b data-en="Education">الدراسة</b><span data-en="Studied at Oman Tourism College, with specialized hospitality training in China.">درس في كلية عُمان للسياحة، وتلقّى تدريباً متخصصاً في الضيافة في الصين.</span></div>
+      <div class="fact"><b data-en="Certificates">الشهادات</b><span data-en="Training certificates in hotel management and in food health &amp; safety.">شهادات تدريبية في إدارة الفنادق وفي صحة وسلامة الغذاء.</span></div>
+      <div class="fact"><b data-en="Focus">الاهتمام</b><span data-en="Food safety culture, staff training, and service quality in Omani hospitality.">ثقافة سلامة الغذاء، وتدريب فرق العمل، وجودة الخدمة في الضيافة العُمانية.</span></div>
+    </div>
+  </div>
+
+  <div class="card tabpanel" id="tab-intro" role="tabpanel" hidden>
+    <h3 data-en="Introduction">المقدمة</h3>
+    <p>سلامة الغذاء ليست إجراءً يُستكمل قبل زيارة المفتش، بل هي ثقافة يومية تحمي صحة الناس وسمعة المنشأة واستمرار عملها. فحادثة تسمم غذائي واحدة قد تكلّف المنشأة ما بنته في سنوات، بينما تمنعها عادات بسيطة منتظمة: غسل يدين صحيح، ودرجة حرارة مضبوطة، وفصلٌ واضح بين النيئ والمطبوخ، وسجلٌّ يُكتب في وقته.</p>
+    <p>تأخذك هذه الموسوعة في رحلة متدرب من خمس خطوات، عبر ستة أركان: القوانين والتشريعات العُمانية، وإدارة المخاطر ونظام HACCP، والممارسات الصحية GHP/GMP، والميكروبيولوجيا والتلوث، وسلسلة التبريد والتخزين، والتفتيش والتدقيق. وفي نهاية الرحلة اختبار نهائي من <span class="num">50</span> سؤالاً بنسبة نجاح <span class="num">90%</span>، ثم شهادة برقم تسلسلي، ونسخة PDF من الموسوعة للاحتفاظ بها.</p>
+    <p>المحتوى مفتوح للقراءة والتصفح دون أي بوابة؛ فالمعرفة أولاً، وبيانات المتدرب تُطلب فقط عند الاختبار وإصدار الشهادة.</p>
+    <div class="note" style="margin-top:16px"><b data-en="Important note:">تنبيه مهم:</b> <span data-en="This encyclopedia is an educational guide. Always follow the current Omani legislation and the guidance of the competent authorities when applying any procedure.">هذه الموسوعة دليل تعليمي إرشادي؛ وعند التطبيق تُراجَع دائماً التشريعات العُمانية السارية وتوجيهات الجهات المختصة، فهي المرجع الملزم.</span></div>
+  </div>
+</section>
+
+<!-- Journey -->
+<section class="sec" id="journey">
+  <div class="sec-head">
+    <span class="kicker" data-en="How it works">كيف تسير الرحلة</span>
+    <h2 data-en="The Trainee Journey">رحلة المتدرب</h2>
+    <p data-en="Five steps from first reading to certificate. Reading is open to everyone; registration is only needed for the exam and certificate.">خمس خطوات من أول قراءة حتى الشهادة. القراءة مفتوحة للجميع، والتسجيل يُطلب فقط للاختبار والشهادة.</p>
+  </div>
+  <div class="journey">
+    <article class="card step"><span class="n num">1</span><h3 data-en="Read the pillars">اقرأ الأركان</h3><p data-en="Browse the six pillars and twenty-four chapters freely, and search any topic.">تصفّح الأركان الستة والفصول الأربعة والعشرين بحرية، وابحث عن أي موضوع.</p><p style="margin-top:10px"><a href="#encyclopedia" data-en="Browse content ←">تصفح المحتوى ←</a></p></article>
+    <article class="card step"><span class="n num">2</span><h3 data-en="Apply &amp; use checklists">طبّق واستخدم القوائم</h3><p data-en="Use the practical checklists and record templates in your establishment.">استخدم قوائم التحقق العملية وقوالب السجلات في منشأتك.</p><p style="margin-top:10px"><a href="#ch-6-1" data-en="Inspection checklist ←">قائمة التفتيش ←</a></p></article>
+    <article class="card step"><span class="n num">3</span><h3 data-en="Register your details">سجّل بياناتك</h3><p data-en="Name, civil ID, employer, and phone — used for your certificate.">الاسم والرقم المدني وجهة العمل ورقم الهاتف — لإصدار شهادتك.</p><p style="margin-top:10px"><a href="#trainee" data-en="Trainee form ←">نموذج المتدرب ←</a></p></article>
+    <article class="card step"><span class="n num">4</span><h3 data-en="Final exam">الاختبار النهائي</h3><p><span class="num">50</span> <span data-en="questions, pass mark">سؤالاً، ونسبة النجاح</span> <span class="num">90%</span> <span data-en="with one retake.">مع إعادة واحدة.</span></p><p style="margin-top:10px"><a href="#exam" data-en="Exam rules ←">قواعد الاختبار ←</a></p></article>
+    <article class="card step"><span class="n num">5</span><h3 data-en="Certificate &amp; PDF">الشهادة ونسخة PDF</h3><p data-en="A certificate with a serial number, plus a downloadable PDF copy.">شهادة برقم تسلسلي، ونسخة PDF قابلة للتنزيل.</p><p style="margin-top:10px"><a href="#certificate" data-en="Certificate preview ←">معاينة الشهادة ←</a></p></article>
+  </div>
+</section>
+
+<!-- Pillars -->
+<section class="sec" id="pillars">
+  <div class="sec-head">
+    <span class="kicker" data-en="Curriculum">المنهج</span>
+    <h2 data-en="The Six Pillars">أركان المنهج الستة</h2>
+    <p data-en="Each pillar contains practical chapters. Choose a pillar to jump to its chapters.">كل ركن يضم فصولاً عملية. اختر ركناً للانتقال إلى فصوله مباشرة.</p>
+  </div>
+  <div class="pillars">
+    <a class="card pillar" href="#pillar-1">
+      <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0b7a6e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M6 20h12M12 6H5m7 0h7M5 6l-2.2 5a3.4 3.4 0 0 0 4.4 0L5 6zm14 0l-2.2 5a3.4 3.4 0 0 0 4.4 0L19 6z"/></svg></span>
+      <span class="no" data-en="Pillar One">الركن الأول</span>
+      <h3 data-en="Omani Laws &amp; Legislation">القوانين والتشريعات العُمانية</h3>
+      <p data-en="Your legal duties as a food establishment, traceability and recall, and food labelling.">واجباتك القانونية كمنشأة غذائية، والتتبع والاستدعاء، وبطاقة بيان الغذاء.</p>
+      <span class="go" data-en="Read chapters ←">اقرأ الفصول ←</span>
+    </a>
+    <a class="card pillar" href="#pillar-2">
+      <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0b7a6e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M12 8v4m0 3.5v.5"/></svg></span>
+      <span class="no" data-en="Pillar Two">الركن الثاني</span>
+      <h3 data-en="Risk Management &amp; HACCP">إدارة المخاطر وHACCP</h3>
+      <p data-en="The seven HACCP principles, hazard analysis, and critical control points in practice.">مبادئ HACCP السبعة، وتحليل المخاطر، ونقاط التحكم الحرجة عملياً.</p>
+      <span class="go" data-en="Read chapters ←">اقرأ الفصول ←</span>
+    </a>
+    <a class="card pillar" href="#pillar-3">
+      <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0b7a6e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11.5V7a1.8 1.8 0 0 1 3.6 0V5.5a1.8 1.8 0 0 1 3.6 0V7a1.8 1.8 0 0 1 3.6 0v6.5c0 4-2.6 7.5-6.4 7.5S5 18.4 3.9 15.2L2.6 11.4c-.3-1 .3-2 1.3-2.2.8-.2 1.6.3 2 1L7 12z"/></svg></span>
+      <span class="no" data-en="Pillar Three">الركن الثالث</span>
+      <h3 data-en="Hygiene Practices GHP / GMP">الممارسات الصحية GHP / GMP</h3>
+      <p data-en="Personal hygiene and handwashing, cleaning and sanitizing, and pest control.">النظافة الشخصية وغسل اليدين، والتنظيف والتطهير، ومكافحة الآفات.</p>
+      <span class="go" data-en="Read chapters ←">اقرأ الفصول ←</span>
+    </a>
+    <a class="card pillar" href="#pillar-4">
+      <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0b7a6e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 7.5V4m0 16v-3.5M7.5 12H4m16 0h-3.5M8.8 8.8L6.3 6.3m11.4 11.4l-2.5-2.5m0-6.4l2.5-2.5M6.3 17.7l2.5-2.5"/><circle cx="10.6" cy="11" r=".6" fill="#0b7a6e"/><circle cx="13.6" cy="13.4" r=".6" fill="#0b7a6e"/></svg></span>
+      <span class="no" data-en="Pillar Four">الركن الرابع</span>
+      <h3 data-en="Microbiology &amp; Contamination">الميكروبيولوجيا والتلوث</h3>
+      <p data-en="Food poisoning and its causes, preventing cross-contamination, and allergen management.">التسمم الغذائي وأسبابه، ومنع التلوث الخلطي، وإدارة مسببات الحساسية.</p>
+      <span class="go" data-en="Read chapters ←">اقرأ الفصول ←</span>
+    </a>
+    <a class="card pillar" href="#pillar-5">
+      <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0b7a6e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M12 3l-3 3m3-3l3 3M12 21l-3-3m3 3l3-3M4.2 7.5l15.6 9M4.2 7.5l4.1.4M4.2 7.5l.4 4.1M19.8 16.5l-4.1-.4m4.1.4l-.4-4.1M19.8 7.5l-15.6 9M19.8 7.5l-4.1.4m4.1-.4l-.4 4.1M4.2 16.5l4.1-.4m-4.1.4l.4-4.1"/></svg></span>
+      <span class="no" data-en="Pillar Five">الركن الخامس</span>
+      <h3 data-en="Cold Chain &amp; Storage">سلسلة التبريد والتخزين</h3>
+      <p data-en="The danger zone, safe temperatures, receiving, FIFO/FEFO, and safe thawing.">منطقة الخطر، ودرجات الحرارة الآمنة، والاستلام، وFIFO/FEFO، والإذابة الآمنة.</p>
+      <span class="go" data-en="Read chapters ←">اقرأ الفصول ←</span>
+    </a>
+    <a class="card pillar" href="#pillar-6">
+      <span class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0b7a6e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5a3 3 0 0 1 6 0"/><path d="M9 12l2 2 4-4.5M9 18h6"/></svg></span>
+      <span class="no" data-en="Pillar Six">الركن السادس</span>
+      <h3 data-en="Inspection &amp; Auditing">التفتيش والتدقيق</h3>
+      <p data-en="Inspection readiness, records and templates, and internal audit improvement plans.">الجاهزية للتفتيش، والسجلات والنماذج، والتدقيق الداخلي وخطط التحسين.</p>
+      <span class="go" data-en="Read chapters ←">اقرأ الفصول ←</span>
+    </a>
+  </div>
+
+  <div class="qtemps" style="margin-top:22px" aria-label="مرجع سريع لدرجات الحرارة">
+    <div class="card qtemp"><span class="big num">≤ 5°C</span><b data-en="Chilled storage">التخزين المبرد</b><span data-en="Fridges and chilled display">الثلاجات والعرض المبرد</span></div>
+    <div class="card qtemp"><span class="big num">≤ −18°C</span><b data-en="Frozen storage">التخزين المجمد</b><span data-en="Freezers, food kept solid">المجمدات، والغذاء صلب تماماً</span></div>
+    <div class="card qtemp danger"><span class="big num">5–63°C</span><b data-en="Danger zone">منطقة الخطر</b><span data-en="Bacteria multiply fastest here">هنا تتكاثر البكتيريا بأسرع ما يمكن</span></div>
+    <div class="card qtemp"><span class="big num">≥ 63°C</span><b data-en="Hot holding">الحفظ الساخن</b><span data-en="Buffets and hot display">البوفيهات والعرض الساخن</span></div>
+  </div>
+</section>
+
+<!-- Encyclopedia -->
+<section class="sec" id="encyclopedia">
+  <div class="sec-head">
+    <span class="kicker" data-en="Open to read — no registration needed">مفتوح للقراءة — دون تسجيل</span>
+    <h2 data-en="Encyclopedia Index &amp; Content">فهرس الموسوعة ومحتواها</h2>
+    <p data-en="Search any topic, filter by pillar, and open a chapter to read it. Mark chapters as read to track your progress in this session.">ابحث عن أي موضوع، أو صفِّ حسب الركن، وافتح أي فصل لقراءته. علّم الفصول المقروءة لتتبع تقدمك في هذه الجلسة.</p>
+  </div>
+
+  <div class="searchbar">
+    <div class="field">
+      <input type="search" id="chapterSearch" placeholder="ابحث في الفصول… مثال: غسل اليدين، HACCP، الحساسية، التبريد" aria-label="البحث في فصول الموسوعة">
+    </div>
+    <button class="btn btn-outline" type="button" id="expandAll" data-en="Open all">فتح الكل</button>
+    <button class="btn btn-outline" type="button" id="collapseAll" data-en="Close all">طيّ الكل</button>
+  </div>
+  <div class="chips" id="pillarChips" role="group" aria-label="تصفية حسب الركن">
+    <button class="chip" type="button" data-pillar="all" aria-pressed="true" data-en="All pillars">كل الأركان</button>
+    <button class="chip" type="button" data-pillar="1" aria-pressed="false" data-en="Legislation">التشريعات</button>
+    <button class="chip" type="button" data-pillar="2" aria-pressed="false">HACCP</button>
+    <button class="chip" type="button" data-pillar="3" aria-pressed="false" data-en="Hygiene GHP/GMP">الممارسات الصحية</button>
+    <button class="chip" type="button" data-pillar="4" aria-pressed="false" data-en="Microbiology">الميكروبيولوجيا</button>
+    <button class="chip" type="button" data-pillar="5" aria-pressed="false" data-en="Cold chain">سلسلة التبريد</button>
+    <button class="chip" type="button" data-pillar="6" aria-pressed="false" data-en="Inspection">التفتيش والتدقيق</button>
+  </div>
+  <div class="progress-line">
+    <span id="resultCount"></span>
+    <span aria-hidden="true">·</span>
+    <span id="readCount"></span>
+    <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  </div>
+  <p class="note en-note" id="enNote" hidden><b>Note:</b> Navigation and headings are in English; chapter body text is currently in Arabic.</p>
+  <div class="card empty-msg" id="noResults" hidden>
+    <p><b data-en="No chapters match your search.">لا توجد فصول مطابقة لبحثك.</b></p>
+    <p data-en="Try a shorter word, or clear the filter to see all chapters.">جرّب كلمة أقصر، أو ألغِ التصفية لعرض كل الفصول.</p>
+  </div>
+
+  <!-- Pillar 1 -->
+  <div class="pillar-group" id="pillar-1">
+    <h3><span class="badge" data-en="Pillar One">الركن الأول</span> <span data-en="Omani Laws &amp; Legislation">القوانين والتشريعات العُمانية</span></h3>
+    <p class="gdesc">معرفة واجباتك القانونية هي أساس كل ما يأتي بعدها: ماذا تطلب منك الدولة كمنشأة غذائية، وكيف تثبت التزامك عند التفتيش.</p>
+
+    <details class="chapter" id="ch-1-1" data-pillar="1">
+      <summary><span class="cno num">1.1</span><span><span class="ctitle">الإطار التشريعي ومسؤوليات المنشأة</span><span class="csub">التراخيص، ومسؤولية صاحب المنشأة، وحقوق المفتش وواجباتك تجاهه</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <p>تعمل المنشآت الغذائية في سلطنة عُمان ضمن منظومة تشريعية تنظم سلامة الغذاء من الاستيراد والإنتاج حتى التقديم للمستهلك، وتشرف عليها الجهات المختصة في الدولة والبلديات. والقاعدة الجامعة: <b>صاحب المنشأة مسؤول قانونياً عن سلامة ما يقدمه</b>، حتى لو وقع الخطأ بيد موظف أو مورّد.</p>
+        <h4>واجبات أساسية على كل منشأة</h4>
+        <ul>
+          <li><b>الترخيص الساري:</b> مزاولة النشاط الغذائي بترخيص صحيح للنشاط والموقع، وتجديده قبل انتهائه، وإبرازه عند الطلب.</li>
+          <li><b>عاملون مؤهلون صحياً:</b> التأكد من استيفاء متداولي الغذاء للمتطلبات الصحية والتدريبية التي تقررها الجهات المختصة، وحفظ ما يثبت ذلك في ملف جاهز.</li>
+          <li><b>مصادر معتمدة:</b> شراء المواد الغذائية من مورّدين مرخصين، والاحتفاظ بالفواتير وبيانات التشغيلات.</li>
+          <li><b>منشأة مطابقة:</b> تجهيزات وأسطح وأدوات صالحة للغذاء، وماء صالح للشرب، وصرف صحي سليم، وتهوية وإضاءة كافيتان.</li>
+          <li><b>التعاون مع التفتيش:</b> استقبال المفتش، وتيسير دخوله لجميع الأقسام، وتقديم السجلات المطلوبة دون تأخير، وتنفيذ الملاحظات في المهل المحددة.</li>
+        </ul>
+        <h4>كيف تبقى على اطلاع؟</h4>
+        <ul>
+          <li>عيّن مسؤولاً عن سلامة الغذاء في المنشأة يتابع تحديثات التشريعات والتعاميم.</li>
+          <li>احتفظ بنسخة محدثة من الاشتراطات الصحية الخاصة بنشاطك، وراجعها عند أي تغيير في القائمة أو المعدات أو الموقع.</li>
+          <li>وثّق كل إجراء: ففي عالم سلامة الغذاء، ما لم يُوثَّق كأنه لم يحدث.</li>
+        </ul>
+        <div class="tip"><b>قاعدة ذهبية:</b> اسأل نفسك دائماً: «لو دخل المفتش الآن دون موعد، هل أستطيع إثبات سلامة غذائي بالسجلات والممارسة؟» إن كانت الإجابة نعم، فأنت في الطريق الصحيح.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-1-2" data-pillar="1">
+      <summary><span class="cno num">1.2</span><span><span class="ctitle">التتبع والاستدعاء</span><span class="csub">خطوة للخلف وخطوة للأمام: معرفة مصدر كل مادة وأين ذهبت</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <p>التتبع هو قدرة المنشأة على معرفة مصدر أي مادة غذائية (خطوة للخلف نحو المورّد) وأين استُخدمت أو بيعت (خطوة للأمام نحو المستهلك)، بحيث يمكن سحب منتج ملوث بسرعة ودقة بدل سحب كل شيء أو تعريض الناس للخطر.</p>
+        <h4>ماذا تسجّل عند الاستلام؟</h4>
+        <ul>
+          <li>اسم المادة والمورّد وتاريخ الاستلام والكمية.</li>
+          <li>رقم التشغيلة (Lot/Batch) وتاريخ الإنتاج والانتهاء كما على العبوة.</li>
+          <li>درجة حرارة المادة المبردة أو المجمدة عند الاستلام وحالتها الظاهرية.</li>
+        </ul>
+        <h4>خطة الاستدعاء في خطوات</h4>
+        <ol>
+          <li><b>أوقف البيع والاستخدام فوراً</b> واعزل الكمية المتبقية في مكان مميز بملصق «محجوز — لا يُستخدم».</li>
+          <li><b>حدّد النطاق:</b> أي تشغيلات وأطباق وتواريخ تأثرت؟ ومن تسلّم منها؟</li>
+          <li><b>أبلغ الجهات المختصة</b> والمورّد وفق الإجراءات المعمول بها، واتبع توجيهاتهم في الإتلاف أو الإرجاع.</li>
+          <li><b>تواصل بشفافية</b> مع العملاء المتأثرين إن لزم، دون تهويل أو إخفاء.</li>
+          <li><b>راجع السبب الجذري</b> وحدّث إجراءاتك حتى لا يتكرر الحدث، ووثّق كل خطوة.</li>
+        </ol>
+        <div class="tip"><b>اختبر نفسك:</b> اختر مادة من مخزنك الآن، وحاول خلال ساعة واحدة معرفة مورّدها وتشغيلتها والأطباق التي دخلت فيها. هذا هو «تمرين الاستدعاء الوهمي» الذي تجريه المنشآت المحترفة دورياً.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-1-3" data-pillar="1">
+      <summary><span class="cno num">1.3</span><span><span class="ctitle">بطاقة بيان الغذاء وصدق المعلومات</span><span class="csub">ما يجب أن يعرفه المستهلك عن غذائه قبل أن يأكله</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <p>بطاقة البيان هي «هوية» المنتج الغذائي، وحق المستهلك في معلومة صحيحة كاملة. وينطبق المبدأ نفسه على قوائم الطعام في المطاعم: وصف صادق لا يضلّل الضيف.</p>
+        <h4>بيانات جوهرية على البطاقة</h4>
+        <ul>
+          <li>اسم المنتج وطبيعته، وقائمة المكونات بترتيب تنازلي حسب الوزن.</li>
+          <li>مسببات الحساسية مميزة بوضوح ضمن المكونات أو بعبارة «يحتوي على…».</li>
+          <li>الوزن الصافي، واسم المنتج أو المستورد وعنوانه، وبلد المنشأ.</li>
+          <li>رقم التشغيلة، وتاريخ الإنتاج وتاريخ الانتهاء، وظروف الحفظ المطلوبة.</li>
+          <li>تعليمات الاستخدام عند الحاجة، والقيمة الغذائية وفق المتطلبات السارية.</li>
+        </ul>
+        <h4>في المطعم والمقهى</h4>
+        <ul>
+          <li>لا تصف طبقاً بغير حقيقته: «طازج» لما هو مجمد، أو مكوناً فاخراً غير موجود، غشٌّ يهدم الثقة ويعرّضك للمساءلة.</li>
+          <li>اذكر مسببات الحساسية في القائمة أو درّب فريقك على الإجابة الدقيقة عنها.</li>
+          <li>احذر الادعاءات الصحية («يعالج»، «ينحّف») فهي ممنوعة دون سند واعتماد.</li>
+        </ul>
+        <div class="tip"><b>قاعدة ذهبية:</b> كل كلمة على البطاقة أو القائمة وعدٌ للمستهلك؛ لا تكتب إلا ما تستطيع إثباته.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+    <details class="chapter" id="ch-1-4" data-pillar="1">
+      <summary><span class="cno num">1.4</span><span><span class="ctitle">نظام إدارة سلامة الغذاء FSMS وISO 22000 وضمان المورّدين</span><span class="csub">من ممارسات فردية إلى نظام إداري متكامل قابل للتدقيق والاعتماد</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <p><b>نظام إدارة سلامة الغذاء (FSMS)</b> هو الإطار الذي تنظّم به المنشأة كل ما يتعلق بسلامة غذائها: السياسات، والمسؤوليات، والإجراءات، والتدريب، والرصد، والتحسين المستمر. وهذه الموسوعة (OFSMS) مرجعك التعليمي لبناء هذا النظام وتطبيقه.</p>
+        <h4>ما مواصفة ISO 22000:2018؟</h4>
+        <ul>
+          <li>مواصفة دولية لنظم إدارة سلامة الغذاء، تجمع بين مبادئ HACCP والبرامج الأساسية ومتطلبات الإدارة (القيادة، والتخطيط، والدعم، والتشغيل، وتقييم الأداء، والتحسين).</li>
+          <li>تقوم على التفكير المبني على المخاطر، والتواصل التفاعلي داخل سلسلة الغذاء، وضبط المخاطر ببرامج أساسية وبرامج تشغيلية ونقاط تحكم حرجة.</li>
+          <li>الاعتماد عليها اختياري غالباً، لكنه يرفع ثقة العملاء والجهات المتعاقدة، خاصة في الفنادق والتموين والمصانع.</li>
+          <li>حتى دون اعتماد رسمي، تستطيع أي منشأة تبنّي منطقها: سياسة مكتوبة، وأهداف قابلة للقياس، ومراجعة إدارية دورية.</li>
+        </ul>
+        <h4>ضمان المورّدين</h4>
+        <ul>
+          <li>اعتمد مورّديك بمعايير مكتوبة: ترخيص سارٍ، وسمعة موثقة، وقدرة على التتبع، ووسائل نقل مبردة عند الحاجة.</li>
+          <li>اتفق على مواصفات واضحة لكل مادة: الجودة، والتعبئة، ودرجة حرارة التسليم، ومدة الصلاحية المتبقية عند الاستلام.</li>
+          <li>قيّم أداء المورّد دورياً (الالتزام بالمواعيد، ونسبة الرفض، والشكاوى)، وحدّث قائمة المورّدين المعتمدين.</li>
+          <li>لا تشترِ من مصادر مجهولة مهما كان السعر مغرياً؛ فالمادة الرخيصة مجهولة المصدر أغلى ما قد تدفعه المنشأة.</li>
+        </ul>
+        <div class="tip"><b>خلاصة:</b> التشريع يحدد الحد الأدنى، وFSMS ينظّم عملك اليومي، وISO 22000 يرفع نظامك لمستوى عالمي قابل للاعتماد.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- Pillar 2 -->
+  <div class="pillar-group" id="pillar-2">
+    <h3><span class="badge" data-en="Pillar Two">الركن الثاني</span> <span data-en="Risk Management &amp; HACCP">إدارة المخاطر وHACCP</span></h3>
+    <p class="gdesc">نظام تحليل المخاطر ونقاط التحكم الحرجة هو لغة سلامة الغذاء العالمية: امنع الخطر قبل وقوعه بدل اكتشافه بعد أن يصل إلى الضيف.</p>
+
+    <details class="chapter" id="ch-2-1" data-pillar="2">
+      <summary><span class="cno num">2.1</span><span><span class="ctitle">مبادئ HACCP السبعة</span><span class="csub">الخطة الكاملة في سبع خطوات منطقية</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <p>يقوم نظام <span class="num">HACCP</span> على الوقاية: حدّد أين يمكن أن يتلوث الغذاء في رحلته داخل منشأتك، وضع ضوابط عند تلك النقاط، وراقبها، ووثّق كل شيء. ويسبق المبادئ السبعة إعدادٌ ضروري: تشكيل فريق سلامة غذاء، ووصف المنتج واستخدامه المقصود، ورسم مخطط تدفق للعملية والتحقق منه على أرض الواقع.</p>
+        <ol>
+          <li><b>تحليل المخاطر:</b> حصر المخاطر البيولوجية والكيميائية والفيزيائية ومسببات الحساسية في كل خطوة، وتقدير احتمالها وشدتها.</li>
+          <li><b>تحديد نقاط التحكم الحرجة (CCP):</b> الخطوات التي يمنع التحكم فيها الخطر أو يزيله أو يخفضه لمستوى مقبول، كالطهي والتبريد.</li>
+          <li><b>وضع الحدود الحرجة:</b> قيمة قابلة للقياس تفصل الآمن عن غير الآمن، مثل بلوغ قلب الدجاج <span class="num">75°C</span>.</li>
+          <li><b>إجراءات الرصد:</b> من يقيس؟ بماذا؟ وكم مرة؟ مثل قياس حرارة الثلاجة مرتين يومياً بميزان معاير.</li>
+          <li><b>الإجراءات التصحيحية:</b> ماذا نفعل عند تجاوز الحد؟ إطالة الطهي، أو إعادة التبريد السريع، أو إتلاف المنتج — محددة مسبقاً لا مرتجلة.</li>
+          <li><b>التحقق:</b> التأكد أن النظام يعمل: معايرة الموازين، ومراجعة السجلات، وتدقيق داخلي دوري.</li>
+          <li><b>حفظ السجلات:</b> توثيق الرصد والتصحيح والتحقق في نماذج واضحة محفوظة لمدة مناسبة.</li>
+        </ol>
+        <div class="tip"><b>تذكّر:</b> HACCP لا يعمل وحده؛ يحتاج برامج أساسية قبله: نظافة شخصية، وتنظيف وتطهير، ومكافحة آفات، وصيانة، وتدريب — وهي موضوع الركن الثالث.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-2-2" data-pillar="2">
+      <summary><span class="cno num">2.2</span><span><span class="ctitle">تحليل المخاطر: أنواعها ومصادرها</span><span class="csub">بيولوجية وكيميائية وفيزيائية ومسببات حساسية</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <table>
+          <thead><tr><th>نوع الخطر</th><th>أمثلة</th><th>مصادر شائعة</th></tr></thead>
+          <tbody>
+            <tr><td><b>بيولوجي</b></td><td>بكتيريا (سالمونيلا، ليستيريا)، فيروسات (نوروفيروس)، طفيليات، عفن وخمائر</td><td>مواد نيئة، أيدي العاملين، ماء ملوث، آفات، تلوث خلطي</td></tr>
+            <tr><td><b>كيميائي</b></td><td>منظفات ومطهرات، مبيدات، معادن ثقيلة، سموم طبيعية في بعض الأسماك والفطر</td><td>تخزين مواد التنظيف قرب الغذاء، رش المبيدات، أوعية غير غذائية</td></tr>
+            <tr><td><b>فيزيائي</b></td><td>زجاج، معدن، بلاستيك، عظام، حجارة، شعر، مجوهرات</td><td>معدات مكسورة، تعبئة رديئة، إهمال المظهر الشخصي</td></tr>
+            <tr><td><b>مسببات حساسية</b></td><td>الحليب، البيض، الفول السوداني، الغلوتين وغيرها من الأربعة عشر</td><td>تلوث خلطي أثناء التحضير، بطاقة بيان ناقصة، خطأ في الطلب</td></tr>
+          </tbody>
+        </table>
+        <h4>كيف تقدّر خطورة كل خطر؟</h4>
+        <ul>
+          <li><b>الاحتمالية:</b> ما مدى توقع حدوثه في منشأتك بظروفها الحالية؟</li>
+          <li><b>الشدة:</b> ما أثره على صحة المستهلك، خاصة الأطفال وكبار السن والحوامل وضعاف المناعة؟</li>
+          <li>المخاطر عالية الاحتمالية والشدة تُدار بنقاط تحكم حرجة، والأقل تُدار بالبرامج الأساسية والممارسات الجيدة.</li>
+        </ul>
+        <div class="tip"><b>مثال عملي:</b> في طبق دجاج مشوي، الخطر البيولوجي (سالمونيلا) يُقضى عليه عند نقطة تحكم حرجة هي الطهي حتى <span class="num">75°C</span> في القلب؛ أما خطر الشعر فيُدار بغطاء الرأس ضمن الممارسات الصحية.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-2-3" data-pillar="2">
+      <summary><span class="cno num">2.3</span><span><span class="ctitle">نقاط التحكم الحرجة والرصد والتصحيح</span><span class="csub">من الحد الحرج إلى الإجراء التصحيحي: جدول تطبيقي</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <table>
+          <thead><tr><th>الخطوة (CCP)</th><th>الحد الحرج</th><th>الرصد</th><th>الإجراء التصحيحي</th></tr></thead>
+          <tbody>
+            <tr><td>طهي الدواجن واللحوم المفرومة</td><td>قلب المنتج <span class="num">75°C</span></td><td>ميزان مسبار في أسمك جزء، كل دفعة</td><td>متابعة الطهي حتى بلوغ الحد</td></tr>
+            <tr><td>التبريد بعد الطهي</td><td><span class="num">63←21°C</span> خلال ساعتين، ثم إلى <span class="num">5°C</span> خلال 4 ساعات</td><td>قياس الحرارة وتسجيل الوقت</td><td>حمام ثلج وتقسيم الكمية؛ الإتلاف عند تجاوز الوقت الآمن</td></tr>
+            <tr><td>التخزين المبرد</td><td><span class="num">≤ 5°C</span></td><td>مرتين يومياً على الأقل</td><td>نقل الغذاء لثلاجة سليمة، صيانة فورية، تقييم سلامة المحتوى</td></tr>
+            <tr><td>الحفظ الساخن</td><td><span class="num">≥ 63°C</span></td><td>كل ساعتين أثناء العرض</td><td>إعادة تسخين سريعة مرة واحدة إلى <span class="num">75°C</span> أو الإتلاف</td></tr>
+            <tr><td>إعادة التسخين</td><td><span class="num">75°C</span> في القلب، مرة واحدة فقط</td><td>ميزان مسبار كل مرة</td><td>متابعة التسخين؛ عدم إعادة تبريد ما سُخّن</td></tr>
+          </tbody>
+        </table>
+        <h4>قواعد الرصد الجيد</h4>
+        <ul>
+          <li>ميزان حرارة مسبار نظيف ومعاير، يُطهَّر بين قياس وآخر خاصة بين النيئ والمطبوخ.</li>
+          <li>سجّل القيمة الحقيقية لا القيمة «المثالية»؛ فالسجل الصادق يحميك ويكشف الأعطال مبكراً.</li>
+          <li>وقّع كل سجل واجعله يُراجَع من المشرف، فالمراجعة جزء من التحقق.</li>
+        </ul>
+        <div class="tip"><b>معايرة سريعة:</b> ضع المسبار في ماء وثلج مجروش؛ يجب أن يقرأ <span class="num">0°C</span>. وفي ماء مغلي يقرأ قرب <span class="num">100°C</span> مع مراعاة الارتفاع عن سطح البحر.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+    <details class="chapter" id="ch-2-4" data-pillar="2">
+      <summary><span class="cno num">2.4</span><span><span class="ctitle">الأغذية عالية ومنخفضة الخطورة وعوامل نمو البكتيريا</span><span class="csub">ليست كل الأغذية سواء: اعرف أين يشتد الخطر فركّز جهدك</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <h4>أغذية عالية الخطورة</h4>
+        <p>أغذية جاهزة للأكل غنية بالبروتين والرطوبة، تدعم نمو البكتيريا ولا تُطهى قبل التقديم: اللحوم والدواجن المطبوخة الباردة، والأسماك المدخنة، ومنتجات الألبان الطرية، والبيض المطبوخ، والأرز المطبوخ، والسلطات المحضرة، والحلويات بالكريمة. هذه تُحفظ مبردة <span class="num">≤ 5°C</span> دائماً، وتُعامل بأيدٍ نظيفة وأدوات نظيفة، ولا تبقى في منطقة الخطر.</p>
+        <h4>أغذية منخفضة الخطورة</h4>
+        <p>أغذية جافة أو عالية الحموضة أو السكر أو الملح لا تدعم نمو البكتيريا بسهولة: الحبوب والدقيق والسكر والزيوت والمخللات والمربيات والبسكويت. خطورتها أقل لكنها ليست صفراً: احمِها من الرطوبة والآفات والتلوث، واحترم تواريخ انتهائها.</p>
+        <h4>عوامل نمو البكتيريا الستة</h4>
+        <ul>
+          <li><b>الغذاء:</b> البروتينات والسكريات غذاء للبكتيريا كما هي لنا.</li>
+          <li><b>الحموضة:</b> تنمو معظم البكتيريا في الوسط المتعادل، ويحدّها الوسط شديد الحموضة أو القلوية.</li>
+          <li><b>الوقت:</b> في الظروف المثالية قد تتضاعف البكتيريا كل 10–20 دقيقة؛ الساعات تصنع الملايين.</li>
+          <li><b>الحرارة:</b> منطقة الخطر <span class="num">5–63°C</span>، وذروة النمو قرب حرارة الجسم.</li>
+          <li><b>الأكسجين:</b> بعض البكتيريا يحتاجه، وبعضها ينمو في غيابه كالتي في العبوات المفرغة من الهواء.</li>
+          <li><b>الرطوبة:</b> الماء المتاح في الغذاء شرط للنمو؛ التجفيف والتمليح والتسكير وسائل حفظ قديمة وفعالة.</li>
+        </ul>
+        <h4>تحضير الأغذية عالية الخطورة</h4>
+        <ul>
+          <li>حضّر كميات صغيرة على دفعات، وأعد الباقي للثلاجة فوراً، ولا تتركها تنتظر على الطاولة.</li>
+          <li>برّد المكونات قبل الخلط (سلطة البطاطس مثلاً) حتى لا يبدأ الطبق دافئاً.</li>
+          <li>أدوات وأسطح نظيفة مطهرة، وقفازات، ولا تذوّق بالأصابع أبداً.</li>
+          <li>وسّم الطبق المحضّر بتاريخ ووقت التحضير، والتزم بعمره الافتراضي الثانوي (الفصل 5.4).</li>
+        </ul>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- Pillar 3 -->
+  <div class="pillar-group" id="pillar-3">
+    <h3><span class="badge" data-en="Pillar Three">الركن الثالث</span> <span data-en="Hygiene Practices GHP / GMP">الممارسات الصحية GHP / GMP</span></h3>
+    <p class="gdesc">البرامج الأساسية التي يقف عليها كل نظام سلامة غذاء: أشخاص نظيفون، وأسطح نظيفة، وبيئة خالية من الآفات.</p>
+
+    <details class="chapter" id="ch-3-1" data-pillar="3">
+      <summary><span class="cno num">3.1</span><span><span class="ctitle">النظافة الشخصية وغسل اليدين</span><span class="csub">يداك أهم أداة في المطبخ… وأخطر وسيلة لنقل التلوث</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <h4>خطوات غسل اليدين الصحيح</h4>
+        <ol>
+          <li>بلّل اليدين بماء جارٍ دافئ، وضع كمية كافية من الصابون.</li>
+          <li>افرك بقوة لمدة <span class="num">20</span> ثانية: راحتي اليدين، وظهرهما، وبين الأصابع، والإبهامين، وأطراف الأصابع والأظافر، والمعصمين.</li>
+          <li>اشطف جيداً بماء جارٍ نظيف.</li>
+          <li>جفّف بمنشفة ورقية أحادية الاستخدام، واستخدمها لإغلاق الصنبور إن لم يكن تلقائياً.</li>
+          <li>عند الحاجة، استخدم معقم يدين بعد الغسل والتجفيف — لا بديلاً عن الغسل عند اتساخ اليدين.</li>
+        </ol>
+        <h4>متى تغسل يديك؟</h4>
+        <ul class="check" id="check-handwash">
+          <li>عند بدء العمل وقبل لمس أي غذاء</li>
+          <li>بعد استخدام دورة المياه، وبعد الأكل أو الشرب أو التدخين</li>
+          <li>بعد لمس اللحوم أو الدواجن أو الأسماك النيئة، وقبل الانتقال لغذاء آخر</li>
+          <li>بعد لمس الشعر أو الوجه، أو العطس والسعال، أو استخدام الهاتف</li>
+          <li>بعد التعامل مع النفايات أو مواد التنظيف أو النقود</li>
+          <li>بعد لمس أي سطح ملوث، وعند تغيير القفازات</li>
+        </ul>
+        <h4>قواعد المظهر والسلوك</h4>
+        <ul>
+          <li>زي نظيف مخصص للعمل، وغطاء رأس يغطي الشعر كاملاً، وأظافر قصيرة نظيفة دون طلاء.</li>
+          <li>لا مجوهرات في اليدين والمعصمين عدا خاتم زواج بسيط إن سمحت سياسة المنشأة.</li>
+          <li>تغطية الجروح بضماد ملون مقاوم للماء وقفاز فوقه.</li>
+          <li>الإبلاغ عن أعراض القيء أو الإسهال أو اليرقان أو التهاب الحلق مع حمى، والابتعاد عن تداول الغذاء حتى الشفاء التام وفق توجيهات الإدارة والجهات الصحية.</li>
+          <li>القفازات ليست بديلاً عن غسل اليدين؛ غيّرها عند تبديل المهمة وبعد أي تلوث محتمل.</li>
+        </ul>
+        <div class="chapter-foot">
+          <button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button>
+          <button class="smallbtn" type="button" data-download-check="check-handwash" data-title="قائمة أوقات غسل اليدين">تنزيل قائمة غسل اليدين</button>
+        </div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-3-2" data-pillar="3">
+      <summary><span class="cno num">3.2</span><span><span class="ctitle">التنظيف والتطهير</span><span class="csub">التنظيف يزيل الوسخ، والتطهير يقتل الميكروبات — وكلاهما لازم</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <h4>الترتيب الصحيح في ست خطوات</h4>
+        <ol>
+          <li><b>إزالة بقايا الغذاء</b> والأوساخ الظاهرة.</li>
+          <li><b>الغسل</b> بماء ساخن ومنظف مناسب لإذابة الدهون.</li>
+          <li><b>الشطف</b> بماء نظيف لإزالة المنظف.</li>
+          <li><b>التطهير</b> بمطهر غذائي بالتركيز ومدة التلامس المكتوبين على عبوة المنتج.</li>
+          <li><b>الشطف النهائي</b> إن اشترطته تعليمات المطهر.</li>
+          <li><b>التجفيف بالهواء</b> على رف نظيف — لا تجفف بمنشفة قد تعيد التلوث.</li>
+        </ol>
+        <h4>قواعد لا تُنسى</h4>
+        <ul>
+          <li>المطهر على سطح وسخ لا يعمل؛ الدهون وبقايا الطعام تعزل الميكروبات عنه.</li>
+          <li>استخدم شرائط اختبار للتحقق من تركيز المطهر، فالقليل لا يقتل والكثير يلوث كيميائياً.</li>
+          <li>خزّن مواد التنظيف بعيداً تماماً عن الغذاء وأدواته، في عبواتها الأصلية الموسومة — لا تنقلها لعبوات مشروبات أبداً.</li>
+          <li>جدول تنظيف مكتوب: ماذا يُنظَّف، ومتى، وبأي مادة، ومن المسؤول، ومن يتحقق.</li>
+          <li>أسطح التلامس مع الغذاء تُنظَّف وتُطهَّر بين كل نوع غذاء وآخر، وكل أربع ساعات أثناء الاستخدام المتواصل.</li>
+        </ul>
+        <div class="tip"><b>الفرق الجوهري:</b> «نظيف» يعني خالياً من الوسخ المرئي، و«مطهَّر» يعني خُفضت ميكروباته لمستوى آمن. السطح قد يبدو نظيفاً وهو ملوث.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-3-3" data-pillar="3">
+      <summary><span class="cno num">3.3</span><span><span class="ctitle">مكافحة الآفات وإدارة النفايات</span><span class="csub">امنع الدخول والغذاء والمأوى… تنتهي المشكلة قبل أن تبدأ</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <p>الإدارة المتكاملة للآفات (<span class="num">IPM</span>) تعتمد على الوقاية أولاً والمبيد آخراً؛ فوجود آفة واحدة في منطقة الغذاء قد يعني إغلاقاً وغرامة وسمعة مهددة.</p>
+        <h4>أغلق أبواب الآفات الثلاثة</h4>
+        <ul>
+          <li><b>الدخول:</b> سد الشقوق والفتحات حول الأنابيب والأبواب، وتركيب شبك على النوافذ، وستائر هوائية أو شرائط بلاستيكية على مداخل المطبخ، وعدم ترك الأبواب مفتوحة.</li>
+          <li><b>الغذاء:</b> حفظ المواد في عبوات محكمة مغلقة، وتنظيف الانسكابات فوراً، وعدم ترك بقايا طعام مكشوفة ليلاً.</li>
+          <li><b>المأوى والماء:</b> ترتيب المخزن بعيداً عن الجدران وعن الأرض، وإصلاح تسريبات الماء، وإزالة الكراتين الزائدة والخردة.</li>
+        </ul>
+        <h4>الرصد والمكافحة</h4>
+        <ul>
+          <li>مصائد رصد ومصائد ضوئية للحشرات الطائرة بعيداً عن أسطح تحضير الغذاء، تُفحص وتُسجَّل نتائجها.</li>
+          <li>التعاقد مع شركة مكافحة مرخصة، وحفظ تقاريرها وبيانات المواد المستخدمة.</li>
+          <li>لا رش للمبيدات فوق الغذاء أو أسطحه، ولا أثناء التحضير؛ وتغطية كل شيء قبل أي معالجة.</li>
+          <li>علامات تستدعي التدخل الفوري: فضلات، آثار قضم، أجنحة، روائح غريبة، أو رؤية آفة حية.</li>
+        </ul>
+        <h4>النفايات</h4>
+        <ul>
+          <li>حاويات بغطاء يعمل بالقدم، وأكياس متينة، وتفريغ قبل الامتلاء وفي نهاية كل وردية.</li>
+          <li>منطقة نفايات خارجية نظيفة بعيدة عن مدخل المواد الغذائية، وغسل الحاويات دورياً.</li>
+          <li>زيوت القلي المستعملة في عبوات مخصصة تُسلَّم لجهات معتمدة، ولا تُسكب في الصرف.</li>
+        </ul>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+    <details class="chapter" id="ch-3-4" data-pillar="3">
+      <summary><span class="cno num">3.4</span><span><span class="ctitle">محطة غسل اليدين ومعدات المطبخ والبار</span><span class="csub">آلة الثلج، والقطّاعات، وغسيل الأواني، وآلة الآيس كريم، وبار المشروبات</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <h4>محطة غسل اليدين</h4>
+        <ul>
+          <li>مغسلة مخصصة لغسل اليدين فقط، سهلة الوصول في كل قسم، ولا تُستخدم لغسل الغذاء أو الأدوات أو سكب الماء الوسخ.</li>
+          <li>ماء جارٍ دافئ، وصابون سائل، ومناشف ورقية أحادية، وسلة مهملات بغطاء يعمل بالقدم، ولوحة تذكير بخطوات الغسل.</li>
+          <li>لا تخزّن شيئاً داخلها أو أمامها يعيق الوصول إليها؛ المحطة المحجوبة كأنها غير موجودة.</li>
+        </ul>
+        <h4>ملابس ومعدات السلامة الشخصية</h4>
+        <ul>
+          <li>زي عمل نظيف، وغطاء رأس، ومريلة نظيفة عند الحاجة، وحذاء مغلق مانع للانزلاق.</li>
+          <li>قفازات مقاومة للحرارة للفرن، وقفاز شبكي معدني عند استخدام السكاكين والقطّاعات وفق إجراءات المنشأة.</li>
+          <li>السكاكين حادة ونظيفة ومحفوظة في حامل أو شريط مغناطيسي، ولا تُترك في الأحواض أو بين الأطعمة.</li>
+        </ul>
+        <h4>آلة الثلج</h4>
+        <ul>
+          <li>الثلج غذاء! يُنقل بمغرفة مخصصة نظيفة محفوظة خارج الآلة أو في وعاء نظيف، ولا يُلمس باليد أو بالكوب أبداً.</li>
+          <li>تنظيف وتطهير داخلي دوري وفق تعليمات المصنّع، مع تنظيف الفلاتر والمكثف، وتوثيق ذلك.</li>
+          <li>لا تخزّن أي شيء آخر داخل آلة الثلج، ولا تستخدم ثلج العرض في المشروبات.</li>
+        </ul>
+        <h4>القطّاعات والخلاطات</h4>
+        <ul>
+          <li>فكّك ونظّف وطهّر القطّاعة بين كل نوع غذاء وآخر وفي نهاية اليوم؛ بقايا اللحم والجبن بين الشفرات بؤرة تلوث.</li>
+          <li>افصل الكهرباء قبل الفك والتنظيف، وتعامل مع الشفرات بحذر شديد وبالقفاز المعدني.</li>
+          <li>لا تستخدم القطّاعة نفسها للنيئ والجاهز دون تنظيف وتطهير كاملين بينهما.</li>
+        </ul>
+        <h4>غسيل الأواني</h4>
+        <ul>
+          <li>غسالة أوانٍ بحرارة غسيل وشطف وتطهير وفق تعليمات المصنّع، مع اختبار حرارتها دورياً وتسجيله.</li>
+          <li>عند الغسيل اليدوي: ثلاث مراحل — غسيل بماء ساخن ومنظف، وشطف، وتطهير بمحلول بالتركيز الصحيح — ثم تجفيف بالهواء مقلوباً على رف نظيف.</li>
+          <li>افصل منطقة الأواني الوسخة عن النظيفة، ولا تلمس النظيفة بيدين لمستا الوسخة دون غسلهما.</li>
+          <li>افحص الأواني: لا شقوق ولا كسور ولا بقايا؛ التالف يُستبعد فوراً.</li>
+        </ul>
+        <h4>آلة الآيس كريم الطري</h4>
+        <ul>
+          <li>خليط الآيس كريم غذاء عالي الخطورة؛ يُحفظ مبرداً، ولا يُستخدم بعد تاريخه، ولا يُعاد تجميد الذائب.</li>
+          <li>فكّ وتنظيف وتطهير كامل للآلة وفق جدول المصنّع وتعليماته، مع توثيق كل مرة.</li>
+          <li>فوهات التقديم نظيفة دائماً، والمغارف محفوظة في محلول مطهر يُجدَّد أو تُغسل وتُطهَّر دورياً.</li>
+        </ul>
+        <h4>بار المشروبات والعصائر</h4>
+        <ul>
+          <li>الفواكه تُغسل قبل العصر، والعصائر الطازجة تُحفظ مبردة وتُستهلك في يومها.</li>
+          <li>الثلج بمغرفة مخصصة، والزجاجات والعبوات موسومة بتاريخ الفتح، ولا إعادة تعبئة لعبوات منتهية.</li>
+          <li>ألواح وسكاكين مخصصة للفواكه، وأسطح تُنظَّف وتُطهَّر بانتظام، وكؤوس تُمسك من قاعدتها لا من حافتها.</li>
+          <li>الحليب والكريمة والبيض في المشروبات مواد عالية الخطورة: تبريد صارم وتواريخ محترمة.</li>
+        </ul>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- Pillar 4 -->
+  <div class="pillar-group" id="pillar-4">
+    <h3><span class="badge" data-en="Pillar Four">الركن الرابع</span> <span data-en="Microbiology &amp; Contamination">الميكروبيولوجيا والتلوث</span></h3>
+    <p class="gdesc">عدوّك لا يُرى بالعين: تعرّف على الميكروبات المسببة للتسمم، واقطع طرق انتقالها، واحمِ أصحاب الحساسية.</p>
+
+    <details class="chapter" id="ch-4-1" data-pillar="4">
+      <summary><span class="cno num">4.1</span><span><span class="ctitle">التسمم الغذائي وأسبابه</span><span class="csub">أشهر الميكروبات، وأين تختبئ، وكيف توقفها</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <p>تحتاج البكتيريا لتنمو: غذاءً، ورطوبة، وحرارة مناسبة (منطقة الخطر <span class="num">5–63°C</span>)، ووقتاً. اكسر أي عنصر من هذه العناصر — خاصة الحرارة والوقت — توقف نموها. وتذكّر أن بعض البكتيريا تفرز سموماً لا يدمرها الطهي، فالوقاية قبل التكاثر هي الحل الوحيد.</p>
+        <table>
+          <thead><tr><th>الميكروب</th><th>مصادر شائعة</th><th>الوقاية الأهم</th></tr></thead>
+          <tbody>
+            <tr><td><b>السالمونيلا</b></td><td>الدواجن والبيض النيئ، اللحوم النيئة</td><td>طهي كامل حتى <span class="num">75°C</span>، ومنع التلوث الخلطي</td></tr>
+            <tr><td><b>الكامبيلوباكتر</b></td><td>الدواجن النيئة، الحليب غير المبستر</td><td>طهي كامل، وفصل النيئ عن الجاهز، وعدم غسل الدجاج النيئ في الحوض</td></tr>
+            <tr><td><b>الإشريكية القولونية</b></td><td>اللحم المفروم غير المطهو جيداً، الخضروات الملوثة</td><td>طهي المفروم حتى <span class="num">75°C</span>، وغسل الخضروات، ونظافة اليدين</td></tr>
+            <tr><td><b>الليستيريا</b></td><td>الأجبان الطرية، اللحوم الباردة الجاهزة، الأسماك المدخنة</td><td>تبريد <span class="num">≤ 5°C</span>، واحترام تاريخ الانتهاء، وتنظيف الثلاجات</td></tr>
+            <tr><td><b>المكورات العنقودية</b></td><td>جلد الإنسان وأنفه، الأغذية الملموسة كثيراً</td><td>غسل اليدين، وتغطية الجروح، وعدم لمس الجاهز باليد العارية</td></tr>
+            <tr><td><b>العصوية الشمعية (باسيلس)</b></td><td>الأرز المطبوخ المتروك دافئاً</td><td>تبريد الأرز بسرعة أو حفظه ساخناً <span class="num">≥ 63°C</span>، وإعادة تسخينه مرة واحدة</td></tr>
+            <tr><td><b>نوروفيروس</b></td><td>عامل مصاب، محار نيئ، أسطح ملوثة</td><td>استبعاد العامل المصاب بالقيء/الإسهال، وغسل اليدين بالصابون، وتطهير الأسطح</td></tr>
+          </tbody>
+        </table>
+        <div class="tip"><b>الفئات الأشد تأثراً:</b> الأطفال الصغار، وكبار السن، والحوامل، وضعاف المناعة؛ راعِهم بعناية مضاعفة في الطهي والتقديم.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-4-2" data-pillar="4">
+      <summary><span class="cno num">4.2</span><span><span class="ctitle">منع التلوث الخلطي</span><span class="csub">فصل النيئ عن الجاهز في التخزين والتحضير والتقديم</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <p>التلوث الخلطي هو انتقال الميكروبات من غذاء نيئ أو سطح أو يد ملوثة إلى غذاء جاهز للأكل لن يُطهى بعدها — وهو من أكثر أسباب التسمم شيوعاً وأسهلها منعاً.</p>
+        <h4>ترتيب الثلاجة من الأعلى إلى الأسفل</h4>
+        <ol>
+          <li>الأغذية الجاهزة للأكل (في الأعلى دائماً).</li>
+          <li>المأكولات البحرية النيئة.</li>
+          <li>قطع اللحم البقري الكاملة النيئة.</li>
+          <li>اللحم المفروم النيئ.</li>
+          <li>الدواجن النيئة (في الأسفل، لأنها تحتاج أعلى حرارة طهي).</li>
+        </ol>
+        <p>كل مادة في وعاء مغلق موسوم بالاسم والتاريخ، ولا شيء يوضع على أرض الثلاجة مباشرة.</p>
+        <h4>ألواح تقطيع ملوّنة</h4>
+        <table>
+          <thead><tr><th>اللون</th><th>الاستخدام الشائع</th></tr></thead>
+          <tbody>
+            <tr><td><b>أحمر</b></td><td>اللحوم النيئة</td></tr>
+            <tr><td><b>أصفر</b></td><td>الدواجن النيئة</td></tr>
+            <tr><td><b>أزرق</b></td><td>الأسماك والمأكولات البحرية النيئة</td></tr>
+            <tr><td><b>أخضر</b></td><td>الخضروات والفواكه والسلطات</td></tr>
+            <tr><td><b>أبيض</b></td><td>الأغذية الجاهزة والمخبوزات</td></tr>
+            <tr><td><b>بني</b></td><td>اللحوم المطبوخة</td></tr>
+          </tbody>
+        </table>
+        <p>ثبّت نظام الألوان بلوحة توضيحية في المطبخ ودرّب الجميع عليه؛ فالنظام الذي لا يعرفه الفريق لا وجود له. وينطبق الفصل نفسه على السكاكين والملاقط والقفازات.</p>
+        <h4>عادات يومية مانعة</h4>
+        <ul>
+          <li>لا تُعد الغذاء المطبوخ إلى الصحن الذي حمل النيئ إلا بعد غسله وتطهيره.</li>
+          <li>لا تذق الطعام بإصبعك أو بملعقة تعود للقدر؛ ملعقة تذوق نظيفة كل مرة.</li>
+          <li>اغسل يديك وغيّر قفازيك عند الانتقال من النيئ إلى الجاهز.</li>
+          <li>خصّص مناطق وأدوات منفصلة كلما أمكن، وابدأ بالجاهز قبل النيئ عند ضيق المكان.</li>
+        </ul>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-4-3" data-pillar="4">
+      <summary><span class="cno num">4.3</span><span><span class="ctitle">إدارة مسببات الحساسية الغذائية</span><span class="csub">الأربعة عشر مسبباً، وكيف تحمي ضيفاً قد تكلفه لقمة حياته</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <p>الحساسية الغذائية ليست تفضيلاً؛ فكمية ضئيلة جداً قد تسبب صدمة تحسسية مهددة للحياة. لذلك تُعامل مسببات الحساسية كخطر مستقل في خطة HACCP.</p>
+        <h4>مسببات الحساسية الأربعة عشر الشائعة عالمياً</h4>
+        <ol>
+          <li>الغلوتين (القمح والشعير والجاودار والشوفان)</li>
+          <li>القشريات (الروبيان والسلطعون)</li>
+          <li>البيض</li>
+          <li>السمك</li>
+          <li>الفول السوداني</li>
+          <li>الصويا</li>
+          <li>الحليب ومشتقاته</li>
+          <li>المكسرات الشجرية (اللوز والجوز والكاجو…)</li>
+          <li>الكرفس</li>
+          <li>الخردل</li>
+          <li>السمسم</li>
+          <li>ثاني أكسيد الكبريت والكبريتيت (في الفواكه المجففة وغيرها)</li>
+          <li>الترمس</li>
+          <li>الرخويات (المحار والحبار والأخطبوط)</li>
+        </ol>
+        <h4>إجراءات الحماية في المنشأة</h4>
+        <ul>
+          <li><b>اعرف مكوناتك:</b> ملف وصفات محدث يبين مسببات الحساسية في كل طبق، يُراجَع عند تغيير أي مورّد أو مكون.</li>
+          <li><b>أعلن بوضوح:</b> في القائمة أو بعبارة تدعو الضيف لسؤال الفريق، ودرّب مقدمي الخدمة على عدم التخمين أبداً.</li>
+          <li><b>خزّن بأمان:</b> عبوات مغلقة موسومة، ومسببات الحساسية البودرية (الدقيق) بعيداً عن بقية المواد حتى لا تنتشر غباراً.</li>
+          <li><b>حضّر بنظافة:</b> غسل اليدين، وأدوات وأسطح نظيفة مطهرة، وقفازات جديدة، وتحضير طبق الحساسية بعيداً عن بقية الأطباق إن أمكن.</li>
+          <li><b>قدّم بتمييز:</b> علامة واضحة على الطبق (علم أو ملصق) وتسليم منفصل حتى لا يختلط بغيره.</li>
+          <li><b>زيت القلي المشترك</b> ينقل مسببات الحساسية؛ لا تقلي طعام صاحب حساسية في زيت قُلي فيه سمك أو قشريات.</li>
+        </ul>
+        <div class="tip"><b>عند الشك، لا تقدّم:</b> إن لم تكن متأكداً من خلو طبق من مسبب حساسية، قل ذلك للضيف صراحة واعرض بديلاً آمناً. الصدق هنا إنقاذ حياة.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+    <details class="chapter" id="ch-4-4" data-pillar="4">
+      <summary><span class="cno num">4.4</span><span><span class="ctitle">البيض النيئ والتغليف بالتفريغ الهوائي</span><span class="csub">خطرا صامتان يحتاجان وعياً خاصاً في كل مطبخ</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <h4>الوعي بالبيض النيئ</h4>
+        <ul>
+          <li>قد يحمل البيض السالمونيلا على قشرته أو داخله؛ احفظه مبرداً <span class="num">≤ 5°C</span> واستخدمه قبل تاريخه، واستبعد المشقوق والوسخ.</li>
+          <li>اغسل يديك بعد لمس البيض النيئ، ونظّف الأسطح التي لامسها وطهّرها.</li>
+          <li>اطه البيض حتى يتماسك البياض والصفار، خاصة عند تقديمه للأطفال وكبار السن والحوامل وضعاف المناعة.</li>
+          <li>للصلصات والحلويات التي لا تُطهى (المايونيز المنزلي، التيراميسو): استخدم بيضاً مبستراً معالجاً حرارياً بدل البيض النيئ.</li>
+          <li>لا تترك أطباق البيض المطبوخة في منطقة الخطر، وبرّد بقاياها بسرعة.</li>
+        </ul>
+        <h4>التغليف بالتفريغ الهوائي (الفاكيوم)</h4>
+        <ul>
+          <li>إزالة الهواء تطيل العمر الافتراضي لكنها تخلق بيئة تناسب بكتيريا خطيرة تنمو بلا أكسجين، ومنها مسبب التسمم الوشيقي (البوتيوليزم) والليستيريا.</li>
+          <li>لا تستخدم التفريغ الهوائي إلا ضمن خطة سلامة مدروسة: تبريد صارم <span class="num">≤ 5°C</span> أو تجميد، وعمر افتراضي محدد وموسوم، وتدريب للعاملين.</li>
+          <li>وسّم كل عبوة بالمحتوى وتاريخ التغليف وتاريخ الانتهاء، والتزم بالتاريخ التزاماً مطلقاً.</li>
+          <li>لا تفرّغ هواء أغذية مطبوخة ساخنة؛ برّدها أولاً بسرعة وأمان.</li>
+          <li>عبوة منتفخة أو رائحة غريبة عند الفتح تعني الإتلاف الفوري دون تذوق.</li>
+        </ul>
+        <div class="tip"><b>قاعدة:</b> كل تقنية تطيل عمر الغذاء ترفع مسؤوليتك عن ضبط حرارته وتاريخه؛ فالغذاء «المحفوظ» ليس غذاءً «آمناً تلقائياً».</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- Pillar 5 -->
+  <div class="pillar-group" id="pillar-5">
+    <h3><span class="badge" data-en="Pillar Five">الركن الخامس</span> <span data-en="Cold Chain &amp; Storage">سلسلة التبريد والتخزين</span></h3>
+    <p class="gdesc">درجة الحرارة هي حارسك الصامت: أبقِ البارد بارداً والساخن ساخناً، واعبر منطقة الخطر بسرعة.</p>
+
+    <details class="chapter" id="ch-5-1" data-pillar="5">
+      <summary><span class="cno num">5.1</span><span><span class="ctitle">منطقة الخطر ودرجات الحرارة الآمنة</span><span class="csub">الطهي والتبريد وإعادة التسخين والحفظ الساخن بالأرقام</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <p>بين <span class="num">5°C</span> و<span class="num">63°C</span> تتكاثر البكتيريا بسرعة كبيرة — هذه <b>منطقة الخطر</b>. قاعدتها: لا يبقى الغذاء القابل للفساد فيها أكثر من ساعتين، ويُتلف ما بقي أربع ساعات فأكثر، ولا يُعاد تبريده أو تسخينه لإنقاذه.</p>
+        <h4>حرارات قلب الطهي الإرشادية</h4>
+        <table>
+          <thead><tr><th>الغذاء</th><th>حرارة القلب</th><th>ملاحظة</th></tr></thead>
+          <tbody>
+            <tr><td>الدواجن (كاملة أو قطع أو مفرومة)</td><td class="num">75°C</td><td>في أسمك جزء بعيداً عن العظم</td></tr>
+            <tr><td>اللحم المفروم والمصنعات</td><td class="num">75°C</td><td>لا لون وردي في الداخل</td></tr>
+            <tr><td>إعادة تسخين الأطعمة المطبوخة</td><td class="num">75°C</td><td>مرة واحدة فقط، وبسرعة</td></tr>
+            <tr><td>الأسماك والمأكولات البحرية</td><td class="num">63°C</td><td>حتى يتفتت اللحم ويصبح معتماً</td></tr>
+            <tr><td>قطع اللحم الكاملة (ستيك)</td><td class="num">63°C</td><td>مع راحة 3 دقائق؛ الأسطح الخارجية تُحمَّر جيداً</td></tr>
+            <tr><td>الحفظ الساخن في العرض</td><td class="num">≥ 63°C</td><td>يُقاس كل ساعتين ويُحرَّك الطعام لتوزيع الحرارة</td></tr>
+          </tbody>
+        </table>
+        <h4>التبريد الآمن بعد الطهي</h4>
+        <ul>
+          <li>من <span class="num">63°C</span> إلى <span class="num">21°C</span> خلال <b>ساعتين</b>، ثم إلى <span class="num">5°C</span> خلال <b>أربع ساعات</b> إضافية.</li>
+          <li>قسّم الكميات الكبيرة في أوعية ضحلة، واستخدم حمام ماء وثلج مع التحريك، ولا تضع قدراً ساخناً كبيراً في الثلاجة مباشرة.</li>
+          <li>غطِّ الطعام ووسّمه بالاسم وتاريخ التحضير بعد أن يبرد، واحفظه مبرداً <span class="num">≤ 5°C</span> واستخدمه خلال مدة قصيرة محددة في إجراءاتك (غالباً لا تتجاوز 3 أيام للأطعمة المطبوخة).</li>
+        </ul>
+        <div class="tip"><b>لا تعتمد على لون الطعام أو رائحته</b> للحكم على سلامته؛ الميزان المسبار وحده يقول الحقيقة.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-5-2" data-pillar="5">
+      <summary><span class="cno num">5.2</span><span><span class="ctitle">الاستلام والتخزين: FIFO وFEFO</span><span class="csub">بوابة منشأتك الأولى: ما يدخل فاسداً لن يصلحه المطبخ</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <h4>عند الاستلام افحص قبل التوقيع</h4>
+        <ul class="check" id="check-receiving">
+          <li>المورّد معتمد، والفاتورة مطابقة للطلب كميةً ونوعاً</li>
+          <li>العبوات سليمة غير منتفخة أو مثقوبة أو مبللة، والبطاقات واضحة</li>
+          <li>تواريخ الانتهاء كافية للاستخدام قبل نفادها</li>
+          <li>المبردات عند <span class="num">≤ 5°C</span> والمجمدات عند <span class="num">≤ −18°C</span> وصلبة بلا علامات ذوبان وإعادة تجميد</li>
+          <li>اللحوم والأسماك برائحة طبيعية ولون سليم وملمس متماسك</li>
+          <li>لا علامات آفات أو تلوث في وسيلة النقل أو العبوات</li>
+          <li>تخزين فوري: المبرد والمجمد أولاً، ثم الجاف</li>
+        </ul>
+        <p>ارفض أي مادة مشكوك فيها ووثّق الرفض؛ قبولها «مجاملة» للمورّد قد يكلّفك ضيوفك.</p>
+        <h4>تدوير المخزون</h4>
+        <ul>
+          <li><b><span class="num">FIFO</span> — الداخل أولاً يخرج أولاً:</b> رتّب الجديد خلف القديم أو تحته، واستهلك الأقدم أولاً.</li>
+          <li><b><span class="num">FEFO</span> — الأقرب انتهاءً يخرج أولاً:</b> عند اختلاف تواريخ الانتهاء، قدّم الأقرب انتهاءً ولو وصل لاحقاً.</li>
+          <li>وسّم كل وعاء منقول من عبوته الأصلية بالاسم وتاريخ الفتح أو التحضير وتاريخ الانتهاء.</li>
+        </ul>
+        <h4>المخزن الجاف</h4>
+        <ul>
+          <li>بارد جاف مهوّى بعيد عن الشمس والرطوبة، والمواد على رفوف مرتفعة عن الأرض وبعيدة عن الجدران بما يسمح بالتنظيف والفحص.</li>
+          <li>لا مواد غذائية قرب المنظفات والمبيدات أبداً، ولا في دورات المياه أو غرف تبديل الملابس.</li>
+          <li>جرد دوري وإتلاف فوري للمنتهي أو التالف مع التوثيق.</li>
+        </ul>
+        <div class="chapter-foot">
+          <button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button>
+          <button class="smallbtn" type="button" data-download-check="check-receiving" data-title="قائمة فحص الاستلام">تنزيل قائمة الاستلام</button>
+        </div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-5-3" data-pillar="5">
+      <summary><span class="cno num">5.3</span><span><span class="ctitle">التبريد والتجميد والإذابة الآمنة</span><span class="csub">ثلاث طرق صحيحة للإذابة… وطريقة رابعة ممنوعة</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <h4>التبريد والتجميد</h4>
+        <ul>
+          <li>ثلاجات عند <span class="num">≤ 5°C</span> ومجمدات عند <span class="num">≤ −18°C</span>، مع ميزان حرارة ظاهر وسجل قياس مرتين يومياً.</li>
+          <li>لا تكدّس فوق طاقة الثلاجة؛ الهواء البارد يحتاج أن يدور حول الأوعية.</li>
+          <li>أغلق الأبواب بإحكام وقلّل فتحها، ورتّب الأبواب بجوانات سليمة ونظيفة.</li>
+          <li>التجميد يوقف نمو البكتيريا ولا يقتلها كلها؛ عند الإذابة تعود للنشاط، لذا عامل المذاب كالطازج تماماً.</li>
+          <li>قسّم اللحوم قبل التجميد لحصص الاستخدام، ووسّمها بالاسم والتاريخ.</li>
+        </ul>
+        <h4>الإذابة الآمنة — ثلاث طرق فقط</h4>
+        <ol>
+          <li><b>في الثلاجة</b> عند <span class="num">≤ 5°C</span> على صينية في الرف السفلي — الأبطأ والأأمن، خطط قبلها بيوم.</li>
+          <li><b>تحت ماء بارد جارٍ</b> والغذاء في عبوة محكمة، مع الطهي فور اكتمال الإذابة.</li>
+          <li><b>في الميكروويف</b> بوضع الإذابة، ثم الطهي فوراً دون انتظار.</li>
+        </ol>
+        <div class="note"><b>ممنوع:</b> إذابة الطعام على طاولة المطبخ بدرجة حرارة الغرفة؛ سطحه الخارجي يدخل منطقة الخطر ويتكاثر فيه الميكروب بينما قلبه ما يزال مجمداً. ولا تُعد تجميد ما أُذيب نيئاً؛ اطهه أولاً ثم جمّد المطبوخ إن لزم.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+    <details class="chapter" id="ch-5-4" data-pillar="5">
+      <summary><span class="cno num">5.4</span><span><span class="ctitle">العمر الافتراضي الثانوي وملصقات الترميز وجدول الزمن والحرارة</span><span class="csub">متى ينتهي عمر الطبق المحضّر؟ وكيف يعرف كل فرد ذلك بنظرة واحدة؟</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <h4>العمر الافتراضي الثانوي</h4>
+        <p>هو المدة الآمنة لاستخدام مادة بعد فتح عبوتها الأصلية أو بعد تحضيرها داخل المنشأة، وهو أقصر دائماً من عمرها وهي مغلقة. حدّد لكل مادة وطبق عمراً ثانوياً في إجراءاتك (مثلاً: أطعمة مطبوخة مبردة حتى 3 أيام، وصلصات محضرة حتى يومين) والتزم به مهما بدا الطعام «سليماً».</p>
+        <h4>ملصقات الترميز اللوني (نقاط الأيام)</h4>
+        <ul>
+          <li>ملصق لكل وعاء: اسم المادة، وتاريخ التحضير أو الفتح، وتاريخ الانتهاء الثانوي، واسم المحضِّر.</li>
+          <li>نظام ألوان لأيام الأسبوع (لون لكل يوم) يجعل المنتهي واضحاً بنظرة واحدة أثناء الجرد اليومي.</li>
+          <li>عند نقل مادة لوعاء آخر انقل ملصقها معها؛ الوعاء بلا ملصق مادة مجهولة تُتلف.</li>
+          <li>جرد يومي سريع للثلاجات: المنتهي يُتلف ويُوثَّق، والأقرب انتهاءً يُقدَّم للاستخدام (FEFO).</li>
+        </ul>
+        <h4>جدول الزمن والحرارة — ملخص الموسوعة</h4>
+        <table>
+          <thead><tr><th>الحالة</th><th>درجة الحرارة</th><th>الزمن / القاعدة</th></tr></thead>
+          <tbody>
+            <tr><td>الحفظ الساخن</td><td class="num">≥ 63°C</td><td>قياس كل ساعتين؛ ما نزل عنها يُعاد تسخينه مرة واحدة إلى <span class="num">75°C</span> أو يُتلف</td></tr>
+            <tr><td>منطقة الخطر</td><td class="num">5–63°C</td><td>أقل من ساعتين مقبول بحذر؛ 4 ساعات فأكثر يعني الإتلاف</td></tr>
+            <tr><td>التخزين المبرد والحفظ البارد</td><td class="num">≤ 5°C</td><td>قياس مرتين يومياً على الأقل وتسجيله</td></tr>
+            <tr><td>التجميد</td><td class="num">≤ −18°C</td><td>غذاء صلب تماماً؛ قياس مرتين يومياً</td></tr>
+            <tr><td>طهي الدواجن والمفروم</td><td class="num">75°C</td><td>في قلب المنتج، كل دفعة</td></tr>
+            <tr><td>إعادة التسخين</td><td class="num">75°C</td><td>مرة واحدة فقط وبسرعة</td></tr>
+            <tr><td>تبريد المطبوخ</td><td class="num">63←21←5°C</td><td>ساعتان للمرحلة الأولى، وأربع ساعات للثانية</td></tr>
+            <tr><td>النقل والتحويل بين الأقسام</td><td>ساخن <span class="num">≥ 63°C</span> / بارد <span class="num">≤ 5°C</span></td><td>أوعية معزولة مغلقة، وأقصر وقت ممكن، وقياس عند الوصول</td></tr>
+          </tbody>
+        </table>
+        <div class="tip"><b>علّق هذا الجدول</b> في المطبخ والمخزن ومنطقة الاستلام؛ فالرقم المعلّق أمام العين يُطبَّق، والرقم في الدرج يُنسى.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+  </div>
+
+  <!-- Pillar 6 -->
+  <div class="pillar-group" id="pillar-6">
+    <h3><span class="badge" data-en="Pillar Six">الركن السادس</span> <span data-en="Inspection &amp; Auditing">التفتيش والتدقيق</span></h3>
+    <p class="gdesc">التفتيش ليس امتحاناً مفاجئاً تخشاه، بل مرآة لنظامك اليومي: إن كان نظامك سليماً كل يوم، كان يوم التفتيش يوماً عادياً.</p>
+
+    <details class="chapter" id="ch-6-1" data-pillar="6">
+      <summary><span class="cno num">6.1</span><span><span class="ctitle">الجاهزية للتفتيش: قائمة التحقق</span><span class="csub">جولة ذاتية أسبوعية بعيني المفتش</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <p>امشِ في منشأتك أسبوعياً بهذه القائمة كما لو كنت المفتش، وسجّل الملاحظات ومسؤول إصلاحها وموعد الإنجاز.</p>
+        <ul class="check" id="check-inspection">
+          <li>التراخيص سارية ومعروضة أو جاهزة للإبراز</li>
+          <li>ملف العاملين: المتطلبات الصحية والتدريبية موثقة ومحدثة</li>
+          <li>العاملون بزي نظيف وغطاء رأس، وأظافر قصيرة، ولا مجوهرات، ولا عامل مريض يتداول الغذاء</li>
+          <li>مغاسل اليدين مجهزة بالماء الدافئ والصابون والمناشف الورقية، ولا تُستخدم لغير غسل اليدين</li>
+          <li>حرارات الثلاجات <span class="num">≤ 5°C</span> والمجمدات <span class="num">≤ −18°C</span>، والسجلات مكتملة وموقعة</li>
+          <li>فصل النيئ عن الجاهز في التخزين والتحضير، وألواح ملونة مستخدمة صحيحاً</li>
+          <li>كل الأوعية موسومة بالاسم والتاريخ، ولا مواد منتهية أو مجهولة</li>
+          <li>الأسطح والأدوات نظيفة ومطهرة، وجدول التنظيف منفذ وموثق</li>
+          <li>مواد التنظيف مخزنة بعيداً عن الغذاء وفي عبوات موسومة</li>
+          <li>لا علامات آفات، وتقارير شركة المكافحة محفوظة، والفتحات مسدودة والشبك سليم</li>
+          <li>النفايات في حاويات مغطاة، ومنطقة النفايات نظيفة، والزيوت المستعملة في عبواتها</li>
+          <li>موازين الحرارة موجودة ومعايرة موثقة</li>
+          <li>خطة HACCP والسجلات جاهزة: استلام، طهي، تبريد، تنظيف، تدريب</li>
+          <li>القائمة وبطاقات البيان صادقة، ومسببات الحساسية معلنة أو الفريق مدرّب على شرحها</li>
+          <li>الأرضيات والجدران والأسقف والمعدات سليمة بلا كسور أو صدأ أو تسريبات</li>
+        </ul>
+        <div class="tip"><b>يوم التفتيش:</b> استقبل المفتش باحترام، ورافقه، وأجب بصدق، ولا تخفِ شيئاً. نفّذ الملاحظات في مواعيدها ووثّق الإصلاح بالصور والسجلات؛ فالتعاون يبني سجلاً طيباً لمنشأتك.</div>
+        <div class="chapter-foot">
+          <button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button>
+          <button class="smallbtn" type="button" data-download-check="check-inspection" data-title="قائمة الجاهزية للتفتيش">تنزيل قائمة التفتيش</button>
+        </div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-6-2" data-pillar="6">
+      <summary><span class="cno num">6.2</span><span><span class="ctitle">السجلات والنماذج</span><span class="csub">ما لم يُوثَّق كأنه لم يحدث: دليلك عند التفتيش والشكاوى</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <table>
+          <thead><tr><th>السجل</th><th>ماذا يوثّق</th><th>تكرار مقترح</th></tr></thead>
+          <tbody>
+            <tr><td>حرارة الثلاجات والمجمدات</td><td>القراءة الفعلية والوقت والموقّع والإجراء عند الانحراف</td><td>مرتين يومياً</td></tr>
+            <tr><td>الاستلام</td><td>المادة والمورّد والتشغيلة والحرارة والقبول أو الرفض</td><td>كل عملية استلام</td></tr>
+            <tr><td>الطهي وإعادة التسخين</td><td>الطبق وحرارة القلب والوقت</td><td>كل دفعة</td></tr>
+            <tr><td>التبريد</td><td>وقت البدء والحرارات حتى بلوغ <span class="num">5°C</span></td><td>كل مرة</td></tr>
+            <tr><td>الحفظ الساخن والبارد في العرض</td><td>حرارات البوفيه والعرض</td><td>كل ساعتين</td></tr>
+            <tr><td>التنظيف والتطهير</td><td>المهمة والمادة والمسؤول والتحقق</td><td>يومياً وفق الجدول</td></tr>
+            <tr><td>مكافحة الآفات</td><td>زيارات الشركة ونتائج المصائد والإجراءات</td><td>كل زيارة وفحص</td></tr>
+            <tr><td>التدريب والصحة</td><td>تدريب العاملين ومتطلباتهم الصحية ومواعيد التجديد</td><td>عند كل تحديث</td></tr>
+            <tr><td>المعايرة والصيانة</td><td>معايرة الموازين وصيانة المعدات</td><td>دورياً وعند الحاجة</td></tr>
+            <tr><td>الشكاوى والاستدعاء</td><td>الشكوى والتحقيق والإجراء والمتابعة</td><td>كل حالة</td></tr>
+          </tbody>
+        </table>
+        <h4>قواعد السجل الجيد</h4>
+        <ul>
+          <li>يُكتب في وقته لا في نهاية الأسبوع من الذاكرة، وبالقيم الحقيقية لا المثالية.</li>
+          <li>تصحيح الخطأ بخط واحد وتوقيع، لا بمحو أو طمس.</li>
+          <li>يراجعه المشرف ويوقّع المراجعة، ويُحفظ مرتباً سهل الوصول لمدة تحددها إجراءات المنشأة والمتطلبات السارية.</li>
+        </ul>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-6-3" data-pillar="6">
+      <summary><span class="cno num">6.3</span><span><span class="ctitle">التدقيق الداخلي وخطط التحسين</span><span class="csub">اكتشف خللك بنفسك قبل أن يكتشفه غيرك</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <p>التدقيق الداخلي مراجعة منظمة يجريها شخص من داخل المنشأة — ويفضل ألا يكون مسؤولاً مباشراً عن القسم المدقَّق — للتأكد أن الإجراءات المكتوبة تُطبَّق فعلاً، وأنها فعالة.</p>
+        <h4>دورة التحسين المستمر</h4>
+        <ol>
+          <li><b>خطّط:</b> حدّد نطاق التدقيق ومعاييره (إجراءاتك، اشتراطات الجهات المختصة، قوائم هذه الموسوعة).</li>
+          <li><b>نفّذ:</b> راقب العمل الفعلي، واسأل العاملين، وراجع السجلات، وقِس الحرارات بنفسك.</li>
+          <li><b>صنّف الملاحظات:</b> حرجة (خطر مباشر — تُعالج فوراً)، أو رئيسية، أو فرص تحسين.</li>
+          <li><b>صحّح السبب الجذري</b> لا العرَض: ثلاجة حارة متكرراً تعني صيانة أو استبدالاً، لا مجرد تسجيل.</li>
+          <li><b>تابع وتحقق:</b> أغلق الملاحظة بعد التأكد من فعالية الإصلاح، وشارك الدروس مع الفريق.</li>
+        </ol>
+        <h4>مؤشرات تراقبها الإدارة</h4>
+        <ul>
+          <li>نسبة اكتمال السجلات في وقتها، وعدد انحرافات الحرارة شهرياً.</li>
+          <li>شكاوى الضيوف المتعلقة بالغذاء وتحليل أسبابها.</li>
+          <li>نتائج جولات قائمة التفتيش الذاتية وسرعة إغلاق الملاحظات.</li>
+          <li>نسبة العاملين المدرّبين والمستوفين للمتطلبات الصحية.</li>
+        </ul>
+        <div class="tip"><b>ثقافة لا خوف:</b> اجعل التدقيق أداة تعلّم لا عقاب؛ فالفريق الذي يخاف يخفي الأخطاء، والفريق الذي يتعلم يمنعها.</div>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+
+    <details class="chapter" id="ch-6-4" data-pillar="6">
+      <summary><span class="cno num">6.4</span><span><span class="ctitle">القيادة والتدريب والانضباط وخدمات التموين</span><span class="csub">النظام الجيد يحتاج قائداً قدوة وفريقاً مدرّباً — داخل المنشأة وخارجها</span></span><span class="chev" aria-hidden="true">▾</span></summary>
+      <div class="chapter-body">
+        <h4>قيادة سلامة الغذاء</h4>
+        <ul>
+          <li>القائد قدوة: يغسل يديه، ويلبس غطاء الرأس، ويقيس الحرارة بنفسه؛ الفريق يقلّد ما يراه لا ما يسمعه.</li>
+          <li>سياسة سلامة غذاء معلنة، ومسؤول محدد بالاسم، واجتماعات قصيرة دورية لمراجعة الملاحظات والسجلات.</li>
+          <li>موارد كافية: أدوات سليمة، وموازين معايرة، ووقت للتنظيف والتدريب ضمن جدول العمل لا على حسابه.</li>
+        </ul>
+        <h4>التدريب والانضباط</h4>
+        <ul>
+          <li>تدريب تأهيلي لكل عامل جديد قبل تداوله الغذاء، وتدريب تنشيطي دوري، وتوثيق الحضور والمواضيع.</li>
+          <li>تعليمات عمل مصورة ومبسطة في أماكن العمل، بلغة يفهمها الفريق.</li>
+          <li>انضباط عادل ومتدرج: تنبيه وتدريب إضافي أولاً، وإجراءات أشد عند تكرار مخالفات خطرة كالعمل أثناء المرض أو تزوير السجلات.</li>
+          <li>كافئ الالتزام علناً؛ الاعتراف بالسلوك الصحيح يرسّخه أكثر من العقاب وحده.</li>
+        </ul>
+        <h4>التموين الداخلي (البوفيهات والولائم)</h4>
+        <ul>
+          <li>خطط للكميات حتى لا يبقى طعام طويلاً في العرض؛ دفعات صغيرة تُجدَّد بدل أطباق ضخمة تبرد.</li>
+          <li>حفظ ساخن <span class="num">≥ 63°C</span> وبارد <span class="num">≤ 5°C</span> مع قياس كل ساعتين، وأدوات تقديم منفصلة لكل طبق.</li>
+          <li>بطاقات أسماء الأطباق ومسببات الحساسية أمام كل طبق في البوفيه.</li>
+          <li>بقايا البوفيه المعروضة للضيوف لا تُعاد للثلاجة ولا تُقدَّم من جديد؛ تُتلف.</li>
+        </ul>
+        <h4>التموين الخارجي (خارج المنشأة)</h4>
+        <ul>
+          <li>نقل في أوعية معزولة مغلقة ونظيفة، ساخناً <span class="num">≥ 63°C</span> أو بارداً <span class="num">≤ 5°C</span>، مع قياس الحرارة عند التحميل والوصول وتوثيقه.</li>
+          <li>أقصر مسار وأقل وقت ممكن، وفصل النيئ عن الجاهز أثناء النقل كما في الثلاجة تماماً.</li>
+          <li>في موقع التقديم: ماء وصابون لغسل اليدين أو بدائل معتمدة، وأسطح نظيفة، وحماية الطعام من الغبار والحشرات والشمس.</li>
+          <li>عند الشك في حرارة طعام أو مدة بقائه أثناء النقل، القرار الآمن هو عدم التقديم.</li>
+        </ul>
+        <div class="chapter-foot"><button class="smallbtn mark-read" type="button">أتممت قراءة هذا الفصل ✓</button></div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- Ask OFSMS -->
+<section class="sec" id="ask">
+  <div class="sec-head">
+    <span class="kicker" data-en="Quick answers from the encyclopedia">إجابات سريعة من الموسوعة</span>
+    <h2 data-en="Ask OFSMS">اسأل OFSMS</h2>
+    <p data-en="Type your question and the assistant searches the encyclopedia chapters for the closest answer, with a link to the full chapter.">اكتب سؤالك وسيبحث المساعد في فصول الموسوعة عن أقرب إجابة، مع رابط للفصل الكامل.</p>
+  </div>
+  <div class="card askbox">
+    <form class="askrow" id="askForm">
+      <input type="text" id="askInput" placeholder="مثال: ما درجة حرارة حفظ الدجاج المطبوخ؟" aria-label="سؤالك لمساعد OFSMS">
+      <button class="btn btn-green" type="submit" data-en="Ask">اسأل</button>
+    </form>
+    <div class="ask-samples" aria-label="أسئلة مقترحة">
+      <button class="chip ask-sample" type="button">كيف أغسل يديّ صحيحاً؟</button>
+      <button class="chip ask-sample" type="button">ما منطقة الخطر؟</button>
+      <button class="chip ask-sample" type="button">كيف أذيب الدجاج المجمد بأمان؟</button>
+      <button class="chip ask-sample" type="button">ما مسببات الحساسية الأربعة عشر؟</button>
+      <button class="chip ask-sample" type="button">كيف أستعد لزيارة المفتش؟</button>
+    </div>
+    <div class="ask-answer" id="askAnswer" hidden></div>
+  </div>
+</section>
+
+<!-- Trainee + Exam -->
+<section class="sec" id="trainee">
+  <div class="sec-head">
+    <span class="kicker" data-en="Step three and four of the journey">الخطوتان الثالثة والرابعة من الرحلة</span>
+    <h2 data-en="Trainee Details &amp; Final Exam">بيانات المتدرب والاختبار النهائي</h2>
+    <p data-en="Reading needs no registration. Your details are only used to issue your certificate after passing the exam.">القراءة لا تحتاج تسجيلاً؛ بياناتك تُستخدم فقط لإصدار شهادتك بعد اجتياز الاختبار.</p>
+  </div>
+  <div class="two-col">
+    <div class="card panel">
+      <h3 data-en="Trainee registration form">نموذج بيانات المتدرب</h3>
+      <p data-en="Fill in your details exactly as they should appear on the certificate. Data stays in this browser session only.">املأ بياناتك كما تريد ظهورها في الشهادة تماماً. تبقى البيانات في جلسة المتصفح هذه فقط.</p>
+      <form class="trainee" id="traineeForm" novalidate>
+        <div>
+          <label for="fName" data-en="Full name">الاسم الكامل</label>
+          <input id="fName" name="name" type="text" autocomplete="name" placeholder="مثال: محمد بن سعيد الحارثي" required>
+        </div>
+        <div>
+          <label for="fCivil" data-en="Civil ID number">الرقم المدني</label>
+          <input id="fCivil" name="civil" type="text" inputmode="numeric" autocomplete="off" placeholder="أرقام فقط" required>
+        </div>
+        <div>
+          <label for="fEmployer" data-en="Employer / establishment">جهة العمل / المنشأة</label>
+          <input id="fEmployer" name="employer" type="text" autocomplete="organization" placeholder="مثال: مطعم … — مسقط" required>
+        </div>
+        <div>
+          <label for="fPhone" data-en="Mobile number">رقم الهاتف النقال</label>
+          <div class="phone-row">
+            <span class="prefix">+968</span>
+            <input id="fPhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="9XXXXXXX" maxlength="8" required>
+          </div>
+        </div>
+        <button class="btn btn-green" type="submit" data-en="Save my details">حفظ بياناتي</button>
+        <div class="form-msg" id="formMsg" hidden></div>
+      </form>
+    </div>
+
+    <div class="card panel" id="exam">
+      <h3 data-en="Final exam">الاختبار النهائي</h3>
+      <p data-en="The exam covers all six pillars. Review the rules, complete your registration, then start when the questions are published.">يشمل الاختبار الأركان الستة كلها. راجع القواعد، وأكمل تسجيلك، ثم ابدأ عند نشر الأسئلة.</p>
+      <ul class="rules">
+        <li><span class="ric num">50</span><div><b data-en="50 questions">50 سؤالاً</b><span data-en="Multiple choice, covering the six pillars.">اختيار من متعدد، تغطي أركان المنهج الستة.</span></div></li>
+        <li><span class="ric num">90%</span><div><b data-en="Pass mark 90%">نسبة النجاح 90%</b><span data-en="That is at least 45 correct answers out of 50.">أي 45 إجابة صحيحة على الأقل من 50.</span></div></li>
+        <li><span class="ric num">×2</span><div><b data-en="One retake allowed">إعادة واحدة مسموحة</b><span data-en="If you do not pass the first time, you may retake the exam once after reviewing the chapters.">إن لم تجتز من أول مرة، يمكنك إعادة الاختبار مرة واحدة بعد مراجعة الفصول.</span></div></li>
+        <li><span class="ric">✓</span><div><b data-en="Certificate &amp; PDF after passing">شهادة ونسخة PDF بعد النجاح</b><span data-en="A certificate with a serial number, plus a downloadable PDF copy of the encyclopedia.">شهادة برقم تسلسلي، موقّعة باسم الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS، ونسخة PDF من الموسوعة قابلة للتنزيل.</span></div></li>
+      </ul>
+      <div class="note"><b data-en="Exam status:">حالة الاختبار:</b> <span data-en="Questions are being prepared and will be published here soon. Meanwhile, read the chapters and register your details so you are ready on day one.">الأسئلة قيد الإعداد وستُنشر هنا قريباً. في هذه الأثناء، اقرأ الفصول وسجّل بياناتك لتكون جاهزاً من أول يوم.</span></div>
+      <p style="margin-top:16px" id="examEligibility"></p>
+      <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+        <button class="btn btn-green" type="button" disabled data-en="Start exam (soon)">ابدأ الاختبار (قريباً)</button>
+        <a class="btn btn-outline" href="#encyclopedia" data-en="Review chapters">مراجعة الفصول</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certificate -->
+<section class="sec" id="certificate">
+  <div class="sec-head">
+    <span class="kicker" data-en="Step five of the journey">الخطوة الخامسة من الرحلة</span>
+    <h2 data-en="Certificate Preview">معاينة الشهادة</h2>
+    <p data-en="This is how your certificate will look after passing the final exam. Register your details above to see your name on it.">هكذا ستبدو شهادتك بعد اجتياز الاختبار النهائي. سجّل بياناتك أعلاه لترى اسمك عليها.</p>
+  </div>
+  <div class="cert" role="img" aria-label="نموذج شهادة إتمام موقّعة باسم الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS">
+    <div class="cert-logo" aria-hidden="true">
+      <img src="assets/043ebe1cfb9f.png" alt="" width="1580" height="583">
+    </div>
+    <div class="ct">شهادة إتمام</div>
+    <div class="cs">الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS · الطبعة الأولى 2026</div>
+    <p style="margin-top:16px">تشهد الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS بأن المتدرب</p>
+    <div class="cname" id="certName">اسم المتدرب</div>
+    <p>قد أتمّ دراسة أركان المنهج الستة واجتاز الاختبار النهائي بنجاح<br>في إدارة وسلامة الغذاء وفق نظام إدارة سلامة الغذاء FSMS</p>
+    <div class="cert-meta">
+      <div class="serial">
+        الرقم التسلسلي: <b id="certSerial">OFSMS-2026-000000</b><br>
+        تاريخ الإصدار: <span id="certDate">بعد اجتياز الاختبار</span>
+      </div>
+      <div class="sign">
+        <div class="cert-seal" aria-hidden="true">
+          <img src="assets/b3783bc89a5b.png" alt="" width="1600" height="1600">
+        </div>
+        <div class="sign-name">الموسوعة العُمانية لإدارة وسلامة الغذاء <span dir="ltr">OFSMS</span></div>
+        <div class="sign-line" aria-hidden="true"></div>
+        <small>جهة إصدار الشهادة والتوقيع عليها</small>
+      </div>
+    </div>
+  </div>
+  <div class="note" style="margin-top:18px"><b data-en="After passing:">بعد النجاح:</b> <span data-en="Your certificate is issued with its serial number, signed and sealed by the Omani Encyclopedia of Food Management &amp; Safety OFSMS, and you can download a PDF copy of the encyclopedia to keep and share with your team.">تُصدر شهادتك برقمها التسلسلي، موقّعة ومختومة باسم الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS، ويمكنك تنزيل نسخة PDF من الموسوعة للاحتفاظ بها ومشاركتها مع فريقك.</span></div>
+</section>
+
+<!-- Oman + contact -->
+<section class="sec" id="oman">
+  <div class="sec-head">
+    <span class="kicker" data-en="Made for Oman">صُنعت لعُمان</span>
+    <h2 data-en="Food Safety in the Sultanate of Oman">سلامة الغذاء في سلطنة عُمان</h2>
+  </div>
+  <div class="card oman">
+    <div>
+      <div class="flag" aria-hidden="true"><i style="background:#ef3340"></i><i style="background:#ffffff"></i><i style="background:#009639"></i></div>
+      <h3 data-en="From Muscat to Salalah, one standard: safe food">من مسقط إلى صلالة، معيار واحد: غذاء آمن</h3>
+      <p data-en="Oman's hotels, restaurants, cafés, catering companies, and food factories serve millions of guests and residents every year. This encyclopedia was written for the people behind that service — chefs, supervisors, waiters, storekeepers, and managers — in clear Arabic and with examples from daily Omani work.">فنادق عُمان ومطاعمها ومقاهيها وشركات التموين ومصانع الأغذية فيها تخدم ملايين الضيوف والمقيمين كل عام. كُتبت هذه الموسوعة للناس خلف هذه الخدمة — الطهاة والمشرفين ومقدمي الخدمة وأمناء المخازن والمديرين — بعربية واضحة وأمثلة من العمل العُماني اليومي.</p>
+      <p data-en="Always follow the current Omani legislation and the guidance of the competent authorities in the Sultanate; they are the binding reference, and this encyclopedia is your educational companion to them.">اتبع دائماً التشريعات العُمانية السارية وتوجيهات الجهات المختصة في السلطنة؛ فهي المرجع الملزم، وهذه الموسوعة رفيقك التعليمي إلى جانبها.</p>
+    </div>
+    <div id="contact">
+      <h3 data-en="Contact us">تواصل معنا</h3>
+      <ul class="contact-list">
+        <li><span aria-hidden="true">✉️</span><span><span data-en="Email:">البريد الإلكتروني:</span> <a href="mailto:info@ofsms.om">info@ofsms.om</a></span></li>
+        <li><span aria-hidden="true">📖</span><span data-en="Corrections, suggestions, and training enquiries are welcome.">نرحب بالتصحيحات والمقترحات واستفسارات التدريب.</span></li>
+        <li><span aria-hidden="true">🇴🇲</span><span data-en="Sultanate of Oman">سلطنة عُمان</span></li>
+      </ul>
+      <p style="margin-top:18px"><a class="btn btn-green" href="mailto:info@ofsms.om?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%88%D8%B9%D8%A9%20OFSMS" data-en="Email the encyclopedia team">راسل فريق الموسوعة</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS</h4>
+        <p data-en="First Edition 2026. Authored by Yousuf bin Juma bin Shuwaired Al Abri. An educational reference for food safety culture in the Sultanate of Oman.">الطبعة الأولى 2026. تأليف يوسف بن جمعه بن شويرد العبري. مرجع تعليمي لثقافة سلامة الغذاء في سلطنة عُمان.</p>
+      </div>
+      <div>
+        <h4 data-en="Encyclopedia">الموسوعة</h4>
+        <ul>
+          <li><a href="#about" data-en="About &amp; dedication">عن الموسوعة والإهداء</a></li>
+          <li><a href="#pillars" data-en="The six pillars">أركان المنهج الستة</a></li>
+          <li><a href="#encyclopedia" data-en="Index &amp; chapters">الفهرس والفصول</a></li>
+          <li><a href="#ask" data-en="Ask OFSMS">اسأل OFSMS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-en="Trainee">المتدرب</h4>
+        <ul>
+          <li><a href="#journey" data-en="Trainee journey">رحلة المتدرب</a></li>
+          <li><a href="#trainee" data-en="Registration form">نموذج البيانات</a></li>
+          <li><a href="#exam" data-en="Final exam">الاختبار النهائي</a></li>
+          <li><a href="#certificate" data-en="Certificate">الشهادة</a></li>
+          <li><a href="mailto:info@ofsms.om">info@ofsms.om</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© <span class="num">2026</span> يوسف بن جمعه بن شويرد العبري — <span data-en="All rights reserved.">جميع الحقوق محفوظة.</span></span>
+      <span data-en="Educational guide — follow current Omani legislation and competent-authority guidance.">دليل تعليمي — تُراجَع التشريعات العُمانية السارية وتوجيهات الجهات المختصة.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s, c){ return (c||document).querySelector(s); };
+  var $$ = function(s, c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+
+  /* ---------- Language toggle (headings & navigation) ---------- */
+  var lang = "ar";
+  var langBtn = $("#langToggle");
+  $$("[data-en]").forEach(function(el){ el.dataset.ar = el.innerHTML; });
+  langBtn.addEventListener("click", function(){
+    lang = (lang === "ar") ? "en" : "ar";
+    document.documentElement.lang = lang;
+    document.documentElement.dir = (lang === "ar") ? "rtl" : "ltr";
+    $$("[data-en]").forEach(function(el){
+      el.innerHTML = (lang === "en") ? el.dataset.en : el.dataset.ar;
+    });
+    langBtn.textContent = (lang === "en") ? "عربي" : "EN";
+    $("#enNote").hidden = (lang !== "en");
+    updateCounts();
+  });
+
+  /* ---------- About tabs ---------- */
+  var tabBtns = $$(".tabbtn");
+  tabBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      tabBtns.forEach(function(b){ b.setAttribute("aria-selected", b === btn ? "true" : "false"); });
+      $$(".tabpanel").forEach(function(p){ p.hidden = (p.id !== "tab-" + btn.dataset.tab); });
+    });
+  });
+
+  /* ---------- Chapters: search, filter, progress ---------- */
+  var chapters = $$("details.chapter");
+  var groups = $$(".pillar-group");
+  var searchInput = $("#chapterSearch");
+  var activePillar = "all";
+  var readSet = {};
+
+  function normalize(t){
+    return (t || "").toLowerCase()
+      .replace(/[\u064B-\u0652\u0640]/g, "")
+      .replace(/[إأآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي").replace(/ؤ/g, "و").replace(/ئ/g, "ي");
+  }
+  chapters.forEach(function(ch){ ch.dataset.search = normalize(ch.textContent); });
+
+  function applyFilter(){
+    var q = normalize(searchInput.value.trim());
+    var visible = 0;
+    chapters.forEach(function(ch){
+      var matchPillar = (activePillar === "all" || ch.dataset.pillar === activePillar);
+      var matchText = (!q || ch.dataset.search.indexOf(q) !== -1);
+      var show = matchPillar && matchText;
+      ch.hidden = !show;
+      if (show) visible++;
+      if (show && q) ch.open = true;
+    });
+    groups.forEach(function(g){
+      var any = $$("details.chapter", g).some(function(ch){ return !ch.hidden; });
+      g.hidden = !any;
+    });
+    $("#noResults").hidden = visible !== 0;
+    updateCounts(visible);
+  }
+  function updateCounts(visible){
+    if (typeof visible !== "number") visible = chapters.filter(function(c){ return !c.hidden; }).length;
+    var read = Object.keys(readSet).length;
+    if (lang === "en"){
+      $("#resultCount").textContent = "Showing " + visible + " of " + chapters.length + " chapters";
+      $("#readCount").textContent = "Read: " + read + " chapters";
+    } else {
+      $("#resultCount").textContent = "يُعرض " + visible + " من " + chapters.length + " فصلاً";
+      $("#readCount").textContent = "قرأتَ " + read + " فصلاً";
+    }
+    $("#progressFill").style.width = (chapters.length ? Math.round(read / chapters.length * 100) : 0) + "%";
+  }
+  searchInput.addEventListener("input", applyFilter);
+  $$("#pillarChips .chip").forEach(function(chip){
+    chip.addEventListener("click", function(){
+      activePillar = chip.dataset.pillar;
+      $$("#pillarChips .chip").forEach(function(c){ c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
+      applyFilter();
+    });
+  });
+  $("#expandAll").addEventListener("click", function(){ chapters.forEach(function(c){ if(!c.hidden) c.open = true; }); });
+  $("#collapseAll").addEventListener("click", function(){ chapters.forEach(function(c){ c.open = false; }); });
+
+  $$(".mark-read").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var ch = btn.closest("details.chapter");
+      if (readSet[ch.id]){
+        delete readSet[ch.id];
+        ch.classList.remove("done"); btn.classList.remove("done");
+        btn.textContent = "أتممت قراءة هذا الفصل ✓";
+      } else {
+        readSet[ch.id] = true;
+        ch.classList.add("done"); btn.classList.add("done");
+        btn.textContent = "تمت القراءة ✓ — اضغط للإلغاء";
+      }
+      updateCounts();
+    });
+  });
+
+  /* Deep links: open chapter when its hash is targeted */
+  function openFromHash(){
+    var id = (location.hash || "").replace("#", "");
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (el && el.tagName === "DETAILS"){ el.hidden = false; el.open = true; }
+  }
+  window.addEventListener("hashchange", openFromHash);
+  openFromHash();
+  applyFilter();
+
+  /* ---------- Downloadable checklists ---------- */
+  $$("[data-download-check]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var list = document.getElementById(btn.dataset.downloadCheck);
+      if (!list) return;
+      var lines = [btn.dataset.title, "الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS — الطبعة الأولى 2026", ""];
+      $$("li", list).forEach(function(li){ lines.push("☐ " + li.textContent.trim()); });
+      lines.push("", "تأليف: يوسف بن جمعه بن شويرد العبري · info@ofsms.om");
+      var blob = new Blob(["\ufeff" + lines.join("\n")], {type: "text/plain;charset=utf-8"});
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = btn.dataset.title + ".txt";
+      document.body.appendChild(a); a.click();
+      setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 400);
+    });
+  });
+
+  /* ---------- Ask OFSMS (searches encyclopedia content) ---------- */
+  var KB = [
+    {k:["غسل","يد","يدين","صابون"], a:"اغسل يديك بالماء الدافئ والصابون وافرك 20 ثانية: الراحتين وظهر اليدين وبين الأصابع والإبهامين وأطراف الأصابع والمعصمين، ثم اشطف وجفف بمنشفة ورقية. واغسلهما عند بدء العمل، وبعد دورة المياه، وبعد لمس النيئ أو النفايات أو الهاتف.", h:"#ch-3-1", t:"فصل النظافة الشخصية وغسل اليدين"},
+    {k:["منطقه الخطر","منطقة الخطر","خطر","حراره","حرارة"], a:"منطقة الخطر هي 5–63°C؛ فيها تتكاثر البكتيريا بسرعة. لا يبقى الغذاء القابل للفساد فيها أكثر من ساعتين، ويُتلف ما بقي 4 ساعات فأكثر. أبقِ البارد عند ≤ 5°C والساخن عند ≥ 63°C.", h:"#ch-5-1", t:"فصل منطقة الخطر ودرجات الحرارة الآمنة"},
+    {k:["اذيب","إذابه","مجمد","تجميد","فريزر"], a:"ثلاث طرق آمنة للإذابة: في الثلاجة عند ≤ 5°C، أو تحت ماء بارد جارٍ والغذاء في عبوة محكمة مع الطهي فوراً، أو في الميكروويف ثم الطهي فوراً. وممنوع الإذابة على طاولة المطبخ. التجميد عند ≤ −18°C.", h:"#ch-5-3", t:"فصل التبريد والتجميد والإذابة الآمنة"},
+    {k:["حساسيه","حساسية","اليرجي"], a:"مسببات الحساسية الأربعة عشر: الغلوتين، القشريات، البيض، السمك، الفول السوداني، الصويا، الحليب، المكسرات الشجرية، الكرفس، الخردل، السمسم، الكبريتيت، الترمس، الرخويات. اعرف مكونات أطباقك، وأعلنها، وحضّر طبق الحساسية بأدوات نظيفة وقفازات جديدة.", h:"#ch-4-3", t:"فصل إدارة مسببات الحساسية"},
+    {k:["مفتش","تفتيش","زياره","زيارة"], a:"استعد بجولة ذاتية أسبوعية بقائمة الجاهزية: تراخيص سارية، ملف عاملين محدث، حرارات وسجلات مكتملة، فصل النيئ عن الجاهز، ملصقات وتواريخ، نظافة وتطهير، ولا علامات آفات. ويوم التفتيش: استقبل باحترام وأجب بصدق ونفّذ الملاحظات في مواعيدها.", h:"#ch-6-1", t:"فصل الجاهزية للتفتيش"},
+    {k:["haccp","هاسب","نقاط التحكم"], a:"مبادئ HACCP السبعة: تحليل المخاطر، تحديد نقاط التحكم الحرجة، وضع الحدود الحرجة، الرصد، الإجراءات التصحيحية، التحقق، وحفظ السجلات. ويحتاج قبلها برامج أساسية كالنظافة والتنظيف ومكافحة الآفات.", h:"#ch-2-1", t:"فصل مبادئ HACCP السبعة"},
+    {k:["طهي","دجاج","لحم","درجه","درجة"], a:"حرارات قلب الطهي: الدواجن واللحم المفروم 75°C، وإعادة التسخين 75°C مرة واحدة، والأسماك 63°C حتى تتفتت، وقطع اللحم الكاملة 63°C مع راحة 3 دقائق. قِس دائماً بميزان مسبار في أسمك جزء.", h:"#ch-5-1", t:"فصل درجات الحرارة الآمنة"},
+    {k:["تبريد","ثلاجه","ثلاجة","تخزين"], a:"الثلاجات عند ≤ 5°C والمجمدات عند ≤ −18°C، مع قياس وتسجيل مرتين يومياً. ورتّب الثلاجة: الجاهز في الأعلى، ثم المأكولات البحرية، فاللحم الكامل، فالمفروم، فالدواجن في الأسفل. وطبّق FIFO وFEFO.", h:"#ch-5-2", t:"فصل الاستلام والتخزين"},
+    {k:["تلوث","خلطي","الواح","ألواح","سكاكين"], a:"امنع التلوث الخلطي بفصل النيئ عن الجاهز في التخزين والتحضير، وبألواح ملونة: أحمر للحوم، أصفر للدواجن، أزرق للأسماك، أخضر للخضروات، أبيض للجاهز، بني للمطبوخ. واغسل يديك وغيّر قفازيك عند الانتقال من النيئ للجاهز.", h:"#ch-4-2", t:"فصل منع التلوث الخلطي"},
+    {k:["تسمم","بكتيريا","سالمونيلا","ميكروب"], a:"أشهر مسببات التسمم: السالمونيلا (دواجن وبيض نيئ)، الكامبيلوباكتر، الإشريكية القولونية (مفروم غير مطهو)، الليستيريا (أغذية جاهزة مبردة)، والمكورات العنقودية (أيدي العاملين). الوقاية: طهي كامل، تبريد ≤ 5°C، نظافة يدين، ومنع التلوث الخلطي.", h:"#ch-4-1", t:"فصل التسمم الغذائي وأسبابه"},
+    {k:["تنظيف","تطهير","مطهر"], a:"الترتيب الصحيح: إزالة بقايا الغذاء، غسيل بماء ساخن ومنظف، شطف، تطهير بالتركيز ومدة التلامس على عبوة المطهر، شطف نهائي إن لزم، وتجفيف بالهواء. المطهر على سطح وسخ لا يعمل.", h:"#ch-3-2", t:"فصل التنظيف والتطهير"},
+    {k:["افات","آفات","حشرات","فئران","صراصير"], a:"أغلق أبواب الآفات الثلاثة: الدخول (سد الشقوق وشبك النوافذ)، الغذاء (عبوات محكمة وتنظيف الانسكابات)، المأوى والماء (ترتيب المخزن وإصلاح التسريبات). وراقب بالمصائد وتعاقد مع شركة مكافحة مرخصة.", h:"#ch-3-3", t:"فصل مكافحة الآفات"},
+    {k:["استلام","مورد","مورّد","شراء"], a:"عند الاستلام: مورّد معتمد، عبوات سليمة، تواريخ كافية، مبردات ≤ 5°C ومجمدات ≤ −18°C صلبة، وتخزين فوري. ارفض المشكوك فيه ووثّق الرفض. واعتمد مورّديك بمعايير مكتوبة وقيّم أداءهم دورياً.", h:"#ch-5-2", t:"فصل الاستلام والتخزين"},
+    {k:["بيض"], a:"احفظ البيض مبرداً ≤ 5°C، واستبعد المشقوق، واغسل يديك بعد لمسه، واطهه حتى يتماسك خاصة للفئات الحساسة. وللصلصات غير المطهوة استخدم بيضاً مبستراً.", h:"#ch-4-4", t:"فصل البيض النيئ والتغليف بالتفريغ"},
+    {k:["فاكيوم","تفريغ","هوائي"], a:"التغليف بالتفريغ الهوائي يطيل العمر لكنه يناسب بكتيريا تنمو بلا أكسجين؛ لا تستخدمه إلا بخطة مدروسة: تبريد ≤ 5°C، عمر افتراضي محدد وموسوم، وتدريب للعاملين. العبوة المنتفخة تُتلف فوراً.", h:"#ch-4-4", t:"فصل البيض النيئ والتغليف بالتفريغ"},
+    {k:["iso","ايزو","22000","نظام"], a:"ISO 22000:2018 مواصفة دولية لنظم إدارة سلامة الغذاء FSMS، تجمع HACCP والبرامج الأساسية ومتطلبات الإدارة والتحسين المستمر. الاعتماد اختياري غالباً لكنه يرفع ثقة العملاء، ويمكن تبنّي منطقها حتى دون اعتماد.", h:"#ch-1-4", t:"فصل نظام FSMS وISO 22000"},
+    {k:["شهاده","شهادة","اختبار","نجاح"], a:"الاختبار النهائي 50 سؤالاً بنسبة نجاح 90% (45 إجابة صحيحة) مع إعادة واحدة. وبعد النجاح تصدر شهادة برقم تسلسلي موقّعة باسم الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS، ويمكنك تنزيل نسخة PDF من الموسوعة.", h:"#exam", t:"قسم الاختبار النهائي"},
+    {k:["سجلات","نماذج","توثيق"], a:"سجلات أساسية: حرارة الثلاجات والمجمدات مرتين يومياً، الاستلام، الطهي وإعادة التسخين، التبريد، التنظيف، مكافحة الآفات، التدريب، المعايرة، والشكاوى. تُكتب في وقتها وبالقيم الحقيقية ويراجعها المشرف.", h:"#ch-6-2", t:"فصل السجلات والنماذج"}
+  ];
+  function ask(q){
+    var nq = normalize(q);
+    var best = null, bestScore = 0;
+    KB.forEach(function(item){
+      var score = 0;
+      item.k.forEach(function(k){ if (nq.indexOf(normalize(k)) !== -1) score += normalize(k).length; });
+      if (score > bestScore){ bestScore = score; best = item; }
+    });
+    var box = $("#askAnswer");
+    box.hidden = false;
+    if (best){
+      box.innerHTML = "<b>إجابة من الموسوعة:</b><p style='margin:8px 0'>" + best.a + "</p><a href='" + best.h + "'><b>" + best.t + " ←</b></a>";
+    } else {
+      box.innerHTML = "<b>لم أجد إجابة مطابقة في الفصول.</b><p style='margin:8px 0'>جرّب كلمات مثل: غسل اليدين، منطقة الخطر، HACCP، الحساسية، التفتيش — أو ابحث في الفهرس أعلاه، أو راسلنا على <a href='mailto:info@ofsms.om'>info@ofsms.om</a>.</p>";
+    }
+  }
+  $("#askForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var q = $("#askInput").value.trim();
+    if (q) ask(q);
+  });
+  $$(".ask-sample").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      $("#askInput").value = btn.textContent.trim();
+      ask(btn.textContent.trim());
+    });
+  });
+
+  /* ---------- Trainee form (session only) + certificate preview ---------- */
+  var trainee = null;
+  function eligibility(){
+    var el = $("#examEligibility");
+    if (trainee){
+      el.innerHTML = "<b style='color:var(--green)'>✓ بياناتك مسجلة يا " + trainee.name + "</b> — ستكون جاهزاً لبدء الاختبار فور نشر الأسئلة.";
+    } else {
+      el.innerHTML = "لم تسجّل بياناتك بعد؛ أكمل نموذج المتدرب لتكون جاهزاً لبدء الاختبار فور نشر الأسئلة.";
+    }
+  }
+  eligibility();
+
+
+  $("#traineeForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = $("#fName").value.trim();
+    var civil = $("#fCivil").value.replace(/\D/g, "");
+    var employer = $("#fEmployer").value.trim();
+    var phone = $("#fPhone").value.replace(/\D/g, "");
+    var msg = $("#formMsg");
+    msg.hidden = false;
+    function err(t){ msg.className = "form-msg err"; msg.textContent = t; }
+    if (name.length < 5) return err("فضلاً أدخل الاسم الكامل كما سيظهر في الشهادة.");
+    if (civil.length < 6 || civil.length > 12) return err("فضلاً أدخل الرقم المدني صحيحاً (أرقام فقط).");
+    if (employer.length < 2) return err("فضلاً أدخل جهة العمل أو المنشأة.");
+    if (phone.length !== 8) return err("فضلاً أدخل رقم هاتف عُماني من 8 أرقام بعد +968.");
+    trainee = { name: name, civil: civil, employer: employer, phone: phone };
+    msg.className = "form-msg ok";
+    msg.innerHTML = "تم حفظ بياناتك في هذه الجلسة ✓<br>الاسم: <b>" + name + "</b> · جهة العمل: <b>" + employer + "</b> · الهاتف: <span class='num'>+968 " + phone + "</span><br>الخطوة التالية: أكمل قراءة الفصول، وابدأ الاختبار فور نشر الأسئلة.";
+    $("#certName").textContent = name;
+    var serial = "OFSMS-2026-" + String(100000 + Math.floor(Math.random() * 900000));
+    $("#certSerial").textContent = serial;
+    eligibility();
+    document.getElementById("certificate").scrollIntoView({behavior: "smooth", block: "start"});
+  });
+})();
+</script>
+</body>
+</html>
