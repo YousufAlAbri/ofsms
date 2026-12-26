@@ -299,6 +299,26 @@ form.trainee input:focus{outline:2px solid var(--green2)}
 .exam-confirm{margin-top:14px;background:var(--warnbg);border:1px solid var(--warnline);border-radius:13px;padding:14px 16px;font-weight:600}
 .exam-confirm .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
 
+/* Trainee number + certificate request letter (shown after passing) */
+.trainee-no{margin-top:14px;background:var(--soft);border:1.5px dashed var(--green2);border-radius:13px;padding:14px 16px;text-align:center}
+.trainee-no b{display:block;font-family:"Noto Kufi Arabic",sans-serif;font-size:1.25rem;color:var(--green);letter-spacing:.5px}
+.trainee-no span{color:var(--muted);font-size:.93rem}
+.cert-request{margin-bottom:22px;padding:28px;border:2px solid var(--green2);scroll-margin-top:110px}
+@media(max-width:900px){.cert-request{scroll-margin-top:200px}}
+.cert-request h3{color:var(--green);font-size:1.3rem;margin-bottom:8px}
+.cert-request>p{color:var(--muted);margin-bottom:18px}
+.letter{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px 26px;line-height:2.1;font-size:1.05rem}
+.letter .to{font-family:"Noto Kufi Arabic",sans-serif;font-weight:800;color:var(--green);font-size:1.12rem;margin-bottom:10px}
+.letter p{margin:6px 0}
+.letter .fill{font-weight:800;color:var(--green);border-bottom:2px dotted var(--gold2);padding:0 5px}
+.letter .contact-line{color:var(--muted);font-size:.96rem}
+.letter .signoff{margin-top:16px}
+.request-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.btn-wa{background:#1faa55;color:#fff}
+.btn-wa:hover{background:#178a44}
+#reqCopyMsg{color:var(--green);font-weight:700}
+@media(max-width:640px){.cert-request{padding:22px 18px}.letter{padding:20px 18px}.request-actions .btn{flex:1 1 100%}}
+
 /* Oman + footer */
 .oman{padding:30px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:26px;align-items:center}
 @media(max-width:900px){.oman{grid-template-columns:minmax(0,1fr)}}
@@ -1322,6 +1342,11 @@ footer .copy{border-top:1px solid rgba(191,224,212,.25);margin-top:30px;padding-
         </div>
         <button class="btn btn-green" type="submit" data-en="Save my details">حفظ بياناتي</button>
         <div class="form-msg" id="formMsg" hidden></div>
+        <div class="trainee-no" id="traineeNoBox" hidden>
+          <span data-en="Your trainee number">رقم المتدرب الخاص بك</span>
+          <b class="num" id="traineeNo"></b>
+          <span data-en="Keep it — it will appear in your certificate request after you pass the exam.">احتفظ به، فسيظهر في طلب الشهادة بعد اجتيازك الاختبار.</span>
+        </div>
       </form>
     </div>
 
@@ -1363,7 +1388,25 @@ footer .copy{border-top:1px solid rgba(191,224,212,.25);margin-top:30px;padding-
   <div class="sec-head">
     <span class="kicker" data-en="Step five of the journey">الخطوة الخامسة من الرحلة</span>
     <h2 data-en="Certificate Preview">معاينة الشهادة</h2>
-    <p data-en="This is how your certificate will look after passing the final exam. Register your details above to see your name on it.">هكذا ستبدو شهادتك بعد اجتياز الاختبار النهائي. سجّل بياناتك أعلاه لترى اسمك عليها.</p>
+    <p data-en="This is how your certificate will look after passing the final exam. When you pass, a certificate request form appears here, ready to send to the encyclopedia management.">هكذا ستبدو شهادتك بعد اجتياز الاختبار النهائي. وعند نجاحك تظهر هنا خانة طلب الشهادة جاهزة للإرسال إلى إدارة الموسوعة.</p>
+  </div>
+  <!-- Certificate request: appears only after completing the course and passing the exam -->
+  <div class="card cert-request" id="certRequest" hidden>
+    <h3 data-en="Request your certificate">طلب الحصول على الشهادة</h3>
+    <p data-en="You have completed the course and passed the exam. Send this request to the encyclopedia management to receive your certificate.">أتممت الدورة واجتزت الاختبار بنجاح. أرسل هذا الطلب إلى إدارة الموسوعة لاستلام شهادتك.</p>
+    <div class="letter" dir="rtl" lang="ar">
+      <p class="to">إدارة الموسوعة العُمانية لإدارة وسلامة الغذاء</p>
+      <p>تحية طيبة وبعد،</p>
+      <p>أتقدم إليكم أنا المتدرب <span class="fill" id="reqName">…………</span>، رقم المتدرب <span class="fill num" id="reqTraineeNo">…………</span>، بطلب الحصول على شهادة إتمام الدورة التدريبية، وقد اجتزت الاختبار المقرر بنجاح<span id="reqScore"></span>.</p>
+      <p class="contact-line" id="reqContact"></p>
+      <p class="signoff">مع خالص التحيات،<br><span class="fill" id="reqSignName">…………</span></p>
+    </div>
+    <div class="request-actions">
+      <a class="btn btn-green" id="reqEmailBtn" href="mailto:yousufalabri@ymail.com"><span data-en="Send by email">إرسال بالبريد الإلكتروني</span></a>
+      <a class="btn btn-wa" id="reqWaBtn" href="https://wa.me/96899669469" target="_blank" rel="noopener"><span data-en="Send via WhatsApp">إرسال عبر واتساب</span></a>
+      <button class="btn btn-outline" type="button" id="reqCopyBtn"><span data-en="Copy the request text">نسخ نص الطلب</span></button>
+      <span id="reqCopyMsg" role="status" aria-live="polite"></span>
+    </div>
   </div>
   <!-- Certificate: Arabic and English only, fixed in every interface language -->
   <div class="cert" dir="rtl" role="img" aria-label="نموذج شهادة إتمام دورة تدريبية بالعربية والإنجليزية موقّعة ومختومة باسم الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS">
@@ -1679,12 +1722,57 @@ footer .copy{border-top:1px solid rgba(191,224,212,.25);margin-top:30px;padding-
 
   /* ---------- Trainee form (session only) + certificate preview ---------- */
   var trainee = null;
+  var lastPass = null;
+  var certRequestText = "";
   function esc(t){ return String(t).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+  /* Certificate request letter: filled with the trainee name and number,
+     revealed only after passing, sent to the management by email or WhatsApp */
+  function fillCertRequest(){
+    if (!trainee || !lastPass) return;
+    $("#reqName").textContent = trainee.name;
+    $("#reqSignName").textContent = trainee.name;
+    $("#reqTraineeNo").textContent = trainee.number;
+    $("#reqScore").textContent = " بنسبة " + lastPass.pct + "٪ (" + lastPass.score + " من " + lastPass.total + ")";
+    $("#reqContact").textContent = "رقم الهاتف: \u2066+968 " + trainee.phone + "\u2069 · جهة العمل: " + trainee.employer;
+    certRequestText =
+      "إدارة الموسوعة العُمانية لإدارة وسلامة الغذاء\n\n" +
+      "تحية طيبة وبعد،\n" +
+      "أتقدم إليكم أنا المتدرب " + trainee.name + "، رقم المتدرب " + trainee.number +
+      "، بطلب الحصول على شهادة إتمام الدورة التدريبية، وقد اجتزت الاختبار المقرر بنجاح بنسبة " +
+      lastPass.pct + "٪ (" + lastPass.score + " من " + lastPass.total + ").\n" +
+      "رقم الهاتف: +968 " + trainee.phone + "\n" +
+      "جهة العمل: " + trainee.employer + "\n\n" +
+      "مع خالص التحيات،\n" + trainee.name;
+    var subject = "طلب الحصول على شهادة إتمام الدورة التدريبية — " + trainee.number;
+    $("#reqEmailBtn").href = "mailto:yousufalabri@ymail.com?subject=" +
+      encodeURIComponent(subject) + "&body=" + encodeURIComponent(certRequestText);
+    $("#reqWaBtn").href = "https://wa.me/96899669469?text=" + encodeURIComponent(certRequestText);
+    $("#certRequest").hidden = false;
+  }
+  $("#reqCopyBtn").addEventListener("click", function(){
+    var done = function(){
+      $("#reqCopyMsg").textContent = (lang === "ar" || lang === "ur")
+        ? "نُسخ نص الطلب، الصقه وأرسله إلى إدارة الموسوعة."
+        : "Request copied — paste it and send it to the management.";
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(certRequestText).then(done, function(){});
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = certRequestText;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  });
   function eligibility(){
     var el = $("#examEligibility");
     var btn = $("#startExamBtn");
     if (trainee){
-      el.innerHTML = t("eligReady", {name: esc(trainee.name)});
+      el.innerHTML = t("eligReady", {name: esc(trainee.name)})
+        + "<br><b>" + ((lang === "ar" || lang === "ur") ? "رقم المتدرب: " : "Trainee number: ")
+        + "<span class='num'>" + esc(trainee.number) + "</span></b>";
       if (!examState && attemptsLeft > 0){ btn.disabled = false; btn.textContent = t("startNow"); }
     } else {
       el.innerHTML = t("eligWait");
@@ -1707,9 +1795,14 @@ footer .copy{border-top:1px solid rgba(191,224,212,.25);margin-top:30px;padding-
     if (civil.length < 6 || civil.length > 12) return err(t("errCivil"));
     if (employer.length < 2) return err(t("errEmployer"));
     if (phone.length !== 8) return err(t("errPhone"));
-    trainee = { name: name, civil: civil, employer: employer, phone: phone };
+    var traineeNumber = "OFSMS-T-" + new Date().getFullYear() + "-" +
+      String(100000 + Math.floor(Math.random() * 900000));
+    trainee = { name: name, civil: civil, employer: employer, phone: phone, number: traineeNumber };
     msg.className = "form-msg ok";
     msg.innerHTML = t("formOk", {name: esc(name), employer: esc(employer), phone: phone});
+    $("#traineeNo").textContent = traineeNumber;
+    $("#traineeNoBox").hidden = false;
+    if (lastPass) fillCertRequest();
     $("#certName").textContent = name;
     var serial = "OFSMS-2026-" + String(100000 + Math.floor(Math.random() * 900000));
     $("#certSerial").textContent = serial;
@@ -1794,8 +1887,16 @@ footer .copy{border-top:1px solid rgba(191,224,212,.25);margin-top:30px;padding-
         " · <span dir='ltr'>" +
         now.toLocaleDateString("en-GB", {year: "numeric", month: "long", day: "numeric"}) +
         "</span>";
+      lastPass = { score: score, total: EXAM_QUESTIONS.length, pct: pct };
+      fillCertRequest();
       res.innerHTML = t("passMsg", vars)
-        + "<div style='margin-top:12px'><button class='btn btn-green' type='button' id='examToCert'>" + t("viewCert") + "</button></div>";
+        + "<div style='margin-top:12px;display:flex;gap:10px;flex-wrap:wrap'>"
+        + "<button class='btn btn-green' type='button' id='examToRequest'>"
+        + ((lang === "ar" || lang === "ur") ? "طلب الشهادة" : "Request your certificate") + "</button>"
+        + "<button class='btn btn-outline' type='button' id='examToCert'>" + t("viewCert") + "</button></div>";
+      $("#examToRequest").addEventListener("click", function(){
+        document.getElementById("certRequest").scrollIntoView({behavior: "smooth", block: "start"});
+      });
       $("#examToCert").addEventListener("click", function(){
         document.getElementById("certificate").scrollIntoView({behavior: "smooth", block: "start"});
       });
