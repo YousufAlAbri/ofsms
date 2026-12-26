@@ -304,9 +304,12 @@ form.trainee input:focus{outline:2px solid var(--green2)}
 .trainee-no b{display:block;font-family:"Noto Kufi Arabic",sans-serif;font-size:1.25rem;color:var(--green);letter-spacing:.5px}
 .trainee-no span{color:var(--muted);font-size:.93rem}
 .cert-request{margin-bottom:22px;padding:28px;border:2px solid var(--green2);scroll-margin-top:110px}
-@media(max-width:900px){.cert-request{scroll-margin-top:200px}}
+@media(max-width:900px){.cert-request{scroll-margin-top:300px}}
 .cert-request h3{color:var(--green);font-size:1.3rem;margin-bottom:8px}
 .cert-request>p{color:var(--muted);margin-bottom:18px}
+.final-badge{display:inline-flex;align-items:center;gap:8px;background:var(--hero-bg);color:#5eead4;border:1.5px solid var(--gold2);border-radius:999px;padding:6px 18px;font-weight:800;font-size:.95rem;margin-bottom:14px}
+.send-note{margin-top:14px;color:var(--muted);font-size:.97rem}
+.mobilenav a.final-link{background:var(--hero-bg);color:#5eead4;border-color:var(--gold2);font-weight:800}
 .letter{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px 26px;line-height:2.1;font-size:1.05rem}
 .letter .to{font-family:"Noto Kufi Arabic",sans-serif;font-weight:800;color:var(--green);font-size:1.12rem;margin-bottom:10px}
 .letter p{margin:6px 0}
@@ -314,6 +317,7 @@ form.trainee input:focus{outline:2px solid var(--green2)}
 .letter .contact-line{color:var(--muted);font-size:.96rem}
 .letter .signoff{margin-top:16px}
 .request-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.request-actions .btn-wa{font-size:1.08rem;padding:13px 32px;box-shadow:0 8px 20px rgba(31,170,85,.28)}
 .btn-wa{background:#1faa55;color:#fff}
 .btn-wa:hover{background:#178a44}
 #reqCopyMsg{color:var(--green);font-weight:700}
@@ -384,6 +388,7 @@ footer .copy{border-top:1px solid rgba(191,224,212,.25);margin-top:30px;padding-
       <a href="#trainee" data-en="Register">بيانات المتدرب</a>
       <a href="#exam" data-en="Exam">الاختبار</a>
       <a href="#certificate" data-en="Certificate">الشهادة</a>
+      <a href="#certRequest" class="final-link" data-en="Final step: certificate request">الخطوة الأخيرة: طلب الشهادة</a>
       <a href="#contact" data-en="Contact">تواصل</a>
     </nav>
   </div>
@@ -487,7 +492,7 @@ footer .copy{border-top:1px solid rgba(191,224,212,.25);margin-top:30px;padding-
     <article class="card step"><span class="n num">2</span><h3 data-en="Apply &amp; use checklists">طبّق واستخدم القوائم</h3><p data-en="Use the practical checklists and record templates in your establishment.">استخدم قوائم التحقق العملية وقوالب السجلات في منشأتك.</p><p style="margin-top:10px"><a href="#ch-6-1" data-en="Inspection checklist ←">قائمة التفتيش ←</a></p></article>
     <article class="card step"><span class="n num">3</span><h3 data-en="Register your details">سجّل بياناتك</h3><p data-en="Name, email, employer, and phone — used to issue your certificate and send it to you.">الاسم والبريد الإلكتروني وجهة العمل ورقم الهاتف — لإصدار شهادتك وإرسالها إليك.</p><p style="margin-top:10px"><a href="#trainee" data-en="Trainee form ←">نموذج المتدرب ←</a></p></article>
     <article class="card step"><span class="n num">4</span><h3 data-en="Final exam">الاختبار النهائي</h3><p><span class="num">50</span> <span data-en="questions, pass mark">سؤالاً، ونسبة النجاح</span> <span class="num">90%</span> <span data-en="with one retake.">مع إعادة واحدة.</span></p><p style="margin-top:10px"><a href="#exam" data-en="Exam rules ←">قواعد الاختبار ←</a></p></article>
-    <article class="card step"><span class="n num">5</span><h3 data-en="Certificate &amp; PDF">الشهادة ونسخة PDF</h3><p data-en="A certificate with a serial number, plus a downloadable PDF copy.">شهادة برقم تسلسلي، ونسخة PDF قابلة للتنزيل.</p><p style="margin-top:10px"><a href="#certificate" data-en="Certificate preview ←">معاينة الشهادة ←</a></p></article>
+    <article class="card step"><span class="n num">5</span><h3 data-en="Certificate &amp; PDF">الشهادة ونسخة PDF</h3><p data-en="A certificate with a serial number, plus a downloadable PDF copy.">شهادة برقم تسلسلي، ونسخة PDF قابلة للتنزيل.</p><p style="margin-top:10px"><a href="#certRequest" data-en="Final step: certificate request ←">الخطوة الأخيرة: طلب الشهادة ←</a></p></article>
   </div>
 </section>
 
@@ -1780,25 +1785,27 @@ footer .copy{border-top:1px solid rgba(191,224,212,.25);margin-top:30px;padding-
   <div class="sec-head">
     <span class="kicker" data-en="Step five of the journey">الخطوة الخامسة من الرحلة</span>
     <h2 data-en="Certificate Preview">معاينة الشهادة</h2>
-    <p data-en="This is how your certificate will look after passing the final exam. When you pass, a certificate request form appears here, ready to send to the encyclopedia management.">هكذا ستبدو شهادتك بعد اجتياز الاختبار النهائي. وعند نجاحك تظهر هنا خانة طلب الشهادة جاهزة للإرسال إلى إدارة الموسوعة.</p>
+    <p data-en="This is how your certificate will look after passing the final exam. The final step — the certificate request — is open below, ready to send to the encyclopedia management by WhatsApp or email.">هكذا ستبدو شهادتك بعد اجتياز الاختبار النهائي. والخطوة الأخيرة — طلب الشهادة — مفتوحة أمامك الآن أسفل هذا النص، جاهزة للإرسال إلى إدارة الموسوعة بالواتساب أو البريد الإلكتروني.</p>
   </div>
-  <!-- Certificate request: appears only after completing the course and passing the exam -->
-  <div class="card cert-request" id="certRequest" hidden>
-    <h3 data-en="Request your certificate">طلب الحصول على الشهادة</h3>
-    <p data-en="You have completed the course and passed the exam. Send this request to the encyclopedia management to receive your certificate.">أتممت الدورة واجتزت الاختبار بنجاح. أرسل هذا الطلب إلى إدارة الموسوعة لاستلام شهادتك.</p>
+  <!-- Final step: certificate request, open as it appears after completing and passing the exam -->
+  <div class="card cert-request" id="certRequest">
+    <span class="final-badge"><span aria-hidden="true">✓</span> <span data-en="Final step — after completing the exam">الخطوة الأخيرة — بعد إكمال الاختبار</span></span>
+    <h3 data-en="Final step: request your certificate">الخطوة الأخيرة: طلب الحصول على الشهادة</h3>
+    <p data-en="You have completed the course and passed the exam. This is the final step: send this request to the encyclopedia management to receive your certificate.">أكملت الدورة واجتزت الاختبار بنجاح، وهذه هي الخطوة الأخيرة: أرسل هذا الطلب إلى إدارة الموسوعة لاستلام شهادتك.</p>
     <div class="letter" dir="rtl" lang="ar">
       <p class="to">إدارة الموسوعة العُمانية لإدارة وسلامة الغذاء</p>
       <p>تحية طيبة وبعد،</p>
-      <p>أتقدم إليكم أنا المتدرب <span class="fill" id="reqName">…………</span>، رقم المتدرب <span class="fill num" id="reqTraineeNo">…………</span>، بطلب الحصول على شهادة إتمام الدورة التدريبية، وقد اجتزت الاختبار المقرر بنجاح<span id="reqScore"></span>.</p>
-      <p class="contact-line" id="reqContact"></p>
-      <p class="signoff">مع خالص التحيات،<br><span class="fill" id="reqSignName">…………</span></p>
+      <p>أتقدم إليكم أنا المتدرب <span class="fill" id="reqName">اسم المتدرب</span>، رقم المتدرب <span class="fill num" id="reqTraineeNo">OFSMS-T-2026-000000</span>، بطلب الحصول على شهادة إتمام الدورة التدريبية، وقد اجتزت الاختبار المقرر بنجاح<span id="reqScore"></span>.</p>
+      <p class="contact-line" id="reqContact">البريد الإلكتروني: … · رقم الهاتف: ‎+968 …‎ · جهة العمل: … — تُملأ بياناتك هنا تلقائياً بعد تسجيل بيانات المتدرب والنجاح في الاختبار.</p>
+      <p class="signoff">مع خالص التحيات،<br><span class="fill" id="reqSignName">اسم المتدرب</span></p>
     </div>
     <div class="request-actions">
+      <a class="btn btn-wa" id="reqWaBtn" href="https://wa.me/96899669469" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg><span data-en="Send via WhatsApp">إرسال عبر واتساب</span></a>
       <a class="btn btn-green" id="reqEmailBtn" href="mailto:yousufalabri@ymail.com"><span data-en="Send by email">إرسال بالبريد الإلكتروني</span></a>
-      <a class="btn btn-wa" id="reqWaBtn" href="https://wa.me/96899669469" target="_blank" rel="noopener"><span data-en="Send via WhatsApp">إرسال عبر واتساب</span></a>
       <button class="btn btn-outline" type="button" id="reqCopyBtn"><span data-en="Copy the request text">نسخ نص الطلب</span></button>
       <span id="reqCopyMsg" role="status" aria-live="polite"></span>
     </div>
+    <p class="send-note" data-en="The WhatsApp button opens WhatsApp with the request message ready — press Send inside WhatsApp to deliver it. The email button opens your mail app with the request ready to send.">زر واتساب يفتح تطبيق واتساب ورسالة الطلب جاهزة فيه، ثم اضغط «إرسال» داخل واتساب ليصل الطلب. وزر البريد الإلكتروني يفتح تطبيق البريد والطلب جاهز للإرسال.</p>
   </div>
   <!-- Certificate: Arabic and English only, fixed in every interface language -->
   <div class="cert" dir="rtl" role="img" aria-label="نموذج شهادة إتمام دورة تدريبية بالعربية والإنجليزية موقّعة ومختومة باسم الموسوعة العُمانية لإدارة وسلامة الغذاء OFSMS">
@@ -2117,31 +2124,43 @@ footer .copy{border-top:1px solid rgba(191,224,212,.25);margin-top:30px;padding-
   var lastPass = null;
   var certRequestText = "";
   function esc(t){ return String(t).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
-  /* Certificate request letter: filled with the trainee name and number,
-     revealed only after passing, sent to the management by email or WhatsApp */
+  /* Final step — certificate request letter. It stays open as it appears
+     after completing and passing the exam: with placeholder details until
+     the trainee registers, then with their own name, number and score.
+     Sent to the management by WhatsApp or email, or copied. */
   function fillCertRequest(){
-    if (!trainee || !lastPass) return;
-    $("#reqName").textContent = trainee.name;
-    $("#reqSignName").textContent = trainee.name;
-    $("#reqTraineeNo").textContent = trainee.number;
-    $("#reqScore").textContent = " بنسبة " + lastPass.pct + "٪ (" + lastPass.score + " من " + lastPass.total + ")";
-    $("#reqContact").textContent = "البريد الإلكتروني: \u2066" + trainee.email + "\u2069 · رقم الهاتف: \u2066+968 " + trainee.phone + "\u2069 · جهة العمل: " + trainee.employer;
+    var name = trainee ? trainee.name : "اسم المتدرب";
+    var number = trainee ? trainee.number : "OFSMS-T-" + new Date().getFullYear() + "-000000";
+    var email = trainee ? trainee.email : "…";
+    var phone = trainee ? trainee.phone : "…";
+    var employer = trainee ? trainee.employer : "…";
+    var scoreText = lastPass
+      ? " بنسبة " + lastPass.pct + "٪ (" + lastPass.score + " من " + lastPass.total + ")"
+      : "";
+    $("#reqName").textContent = name;
+    $("#reqSignName").textContent = name;
+    $("#reqTraineeNo").textContent = number;
+    $("#reqScore").textContent = scoreText;
+    $("#reqContact").textContent = trainee
+      ? "البريد الإلكتروني: \u2066" + email + "\u2069 · رقم الهاتف: \u2066+968 " + phone + "\u2069 · جهة العمل: " + employer
+      : "البريد الإلكتروني: … · رقم الهاتف: \u2066+968 …\u2069 · جهة العمل: … — تُملأ بياناتك هنا تلقائياً بعد تسجيل بيانات المتدرب والنجاح في الاختبار.";
     certRequestText =
       "إدارة الموسوعة العُمانية لإدارة وسلامة الغذاء\n\n" +
       "تحية طيبة وبعد،\n" +
-      "أتقدم إليكم أنا المتدرب " + trainee.name + "، رقم المتدرب " + trainee.number +
-      "، بطلب الحصول على شهادة إتمام الدورة التدريبية، وقد اجتزت الاختبار المقرر بنجاح بنسبة " +
-      lastPass.pct + "٪ (" + lastPass.score + " من " + lastPass.total + ").\n" +
-      "البريد الإلكتروني: " + trainee.email + "\n" +
-      "رقم الهاتف: +968 " + trainee.phone + "\n" +
-      "جهة العمل: " + trainee.employer + "\n\n" +
-      "مع خالص التحيات،\n" + trainee.name;
-    var subject = "طلب الحصول على شهادة إتمام الدورة التدريبية — " + trainee.number;
+      "أتقدم إليكم أنا المتدرب " + name + "، رقم المتدرب " + number +
+      "، بطلب الحصول على شهادة إتمام الدورة التدريبية، وقد اجتزت الاختبار المقرر بنجاح" +
+      scoreText + ".\n" +
+      "البريد الإلكتروني: " + email + "\n" +
+      "رقم الهاتف: +968 " + phone + "\n" +
+      "جهة العمل: " + employer + "\n\n" +
+      "مع خالص التحيات،\n" + name;
+    var subject = "طلب الحصول على شهادة إتمام الدورة التدريبية — " + number;
     $("#reqEmailBtn").href = "mailto:yousufalabri@ymail.com?subject=" +
       encodeURIComponent(subject) + "&body=" + encodeURIComponent(certRequestText);
     $("#reqWaBtn").href = "https://wa.me/96899669469?text=" + encodeURIComponent(certRequestText);
     $("#certRequest").hidden = false;
   }
+  fillCertRequest();
   $("#reqCopyBtn").addEventListener("click", function(){
     var done = function(){
       $("#reqCopyMsg").textContent = (lang === "ar" || lang === "ur")
@@ -2195,7 +2214,7 @@ footer .copy{border-top:1px solid rgba(191,224,212,.25);margin-top:30px;padding-
     msg.innerHTML = t("formOk", {name: esc(name), email: esc(email), employer: esc(employer), phone: phone});
     $("#traineeNo").textContent = traineeNumber;
     $("#traineeNoBox").hidden = false;
-    if (lastPass) fillCertRequest();
+    fillCertRequest();
     $("#certName").textContent = name;
     var serial = "OFSMS-2026-" + String(100000 + Math.floor(Math.random() * 900000));
     $("#certSerial").textContent = serial;
